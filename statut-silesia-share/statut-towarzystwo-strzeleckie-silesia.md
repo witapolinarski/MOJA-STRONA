@@ -120,10 +120,12 @@ Członkowie Towarzystwa dzielą się na:
 
 **§ 12.**
 
-1. Członkiem zwyczajnym Towarzystwa może być osoba fizyczna, w tym obywatel innego państwa, posiadająca pełną zdolność do czynności prawnych, która złoży pisemną (w tym elektroniczną) deklarację członkowską, zaakceptuje Statut i zostanie przyjęta przez Zarząd w drodze uchwały.
+1. Członkiem zwyczajnym Towarzystwa może być osoba fizyczna, w tym obywatel innego państwa, posiadająca pełną zdolność do czynności prawnych, która złoży pisemną (w tym elektroniczną) deklarację członkowską, zaakceptuje Statut, opłaci wpisowe w wysokości ustalonej przez Walne Zebranie Członków i zostanie przyjęta w poczet członków jednoosobową decyzją Prezesa.
 2. Małoletni w wieku od 16 do 18 lat, posiadający ograniczoną zdolność do czynności prawnych, mogą być członkami zwyczajnymi Towarzystwa i korzystać z czynnego i pasywnego prawa wyborczego, z zastrzeżeniem, że w składzie Zarządu większość muszą stanowić osoby o pełnej zdolności do czynności prawnych.
 3. Małoletni poniżej 16 lat mogą, za pisemną zgodą przedstawicieli ustawowych, być członkami Towarzystwa bez prawa udziału w głosowaniu na Walnym Zebraniu Członków oraz bez prawa wybierania i bycia wybieranym do władz Towarzystwa.
-4. Od odmownej uchwały Zarządu w przedmiocie przyjęcia w poczet członków, kandydatowi przysługuje odwołanie do Walnego Zebrania Członków, w terminie 30 dni od dnia doręczenia uchwały wraz z uzasadnieniem. Uchwała Walnego Zebrania Członków jest ostateczna.
+4. Od odmownej decyzji Prezesa w przedmiocie przyjęcia w poczet członków, kandydatowi przysługuje odwołanie do Walnego Zebrania Członków, w terminie 30 dni od dnia doręczenia decyzji wraz z uzasadnieniem. Uchwała Walnego Zebrania Członków jest ostateczna.
+
+> **Komentarz redakcyjny — jednoosobowa decyzja Prezesa o przyjęciu członków zwyczajnych:** Ustawa o stowarzyszeniach (art. 10 ust. 1 pkt 4) wymaga, aby statut określał sposób nabywania członkostwa, ale nie przesądza, czy decyzję podejmuje organ kolegialny, czy jednoosobowy — powierzenie tej kompetencji Prezesowi (zamiast Zarządowi) jest więc prawnie dopuszczalne. Warto jednak mieć na uwadze, że koncentruje to w rękach jednej osoby wpływ na tempo i kierunek rozrastania się grona członków, a pośrednio — na przyszły skład Walnego Zebrania, co może mieć znaczenie w zestawieniu z wcześniej przyjętymi mechanizmami utrudniającymi odwołanie Zarządu (§ 25, § 29). Bezpiecznikiem pozostaje prawo odwołania się do Walnego Zebrania Członków od odmownej decyzji Prezesa (ust. 4) — nie chroni ono jednak przed nadmiernie łatwym *przyjmowaniem* nowych członków. Jeżeli założyciele chcą ograniczyć to ryzyko bez rezygnacji z jednoosobowej decyzyjności Prezesa, można rozważyć np. obowiązek bieżącego informowania Zarządu lub Komisji Rewizyjnej o każdym przyjęciu.
 
 **§ 13.**
 
@@ -220,11 +222,11 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 3. wybór i odwoływanie Prezesa oraz pozostałych członków Zarządu, a także członków Komisji Rewizyjnej;
 4. rozpatrywanie i zatwierdzanie sprawozdań Zarządu i Komisji Rewizyjnej z działalności oraz sprawozdań finansowych;
 5. udzielanie Zarządowi absolutorium, na wniosek Komisji Rewizyjnej;
-6. ustalanie wysokości i trybu płatności składek członkowskich oraz innych świadczeń na rzecz Towarzystwa;
+6. ustalanie wysokości i trybu płatności składek członkowskich, wpisowego oraz innych świadczeń na rzecz Towarzystwa;
 7. podejmowanie uchwał w sprawie nabycia i zbycia nieruchomości oraz zaciągania zobowiązań przekraczających kwotę określoną uchwałą Walnego Zebrania Członków;
 8. podejmowanie uchwał w sprawie podjęcia, zakresu i zakończenia działalności gospodarczej Towarzystwa;
 9. nadawanie i pozbawianie godności członka honorowego;
-10. rozpatrywanie odwołań od uchwał Zarządu w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 17 ust. 3;
+10. rozpatrywanie odwołań od decyzji Prezesa i uchwał Zarządu w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 17 ust. 3;
 11. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku;
 12. podejmowanie innych uchwał w sprawach niezastrzeżonych do kompetencji pozostałych władz Towarzystwa.
 
@@ -284,7 +286,7 @@ Do kompetencji Zarządu należy w szczególności:
 1. kierowanie bieżącą działalnością Towarzystwa i reprezentowanie go na zewnątrz;
 2. realizacja uchwał Walnego Zebrania Członków;
 3. zarządzanie majątkiem i funduszami Towarzystwa oraz podejmowanie decyzji w sprawach majątkowych nieprzekraczających zakresu zwykłego zarządu i kwoty określonej uchwałą Walnego Zebrania Członków;
-4. przyjmowanie i wykluczanie członków, zgodnie z § 12 i § 17;
+4. wykluczanie członków, zgodnie z § 17 (przyjmowanie członków zwyczajnych następuje odrębnie, w drodze jednoosobowej decyzji Prezesa, zgodnie z § 12 ust. 1);
 5. zwoływanie Walnego Zebrania Członków;
 6. uchwalanie regulaminów wewnętrznych Towarzystwa, w tym regulaminu korzystania ze strzelnic, regulaminu zawodów i regulaminu dyscyplinarnego, o ile nie są one zastrzeżone do kompetencji innych władz;
 7. powoływanie i rozwiązywanie komisji, sekcji sportowych oraz innych jednostek organizacyjnych Towarzystwa;
@@ -344,7 +346,7 @@ Do kompetencji Komisji Rewizyjnej należy w szczególności:
 
 Majątek Towarzystwa powstaje z:
 
-1. składek członkowskich;
+1. składek członkowskich i wpisowego;
 2. darowizn, spadków, zapisów;
 3. dotacji, subwencji, grantów oraz środków pochodzących z funduszy publicznych (krajowych i unijnych);
 4. dochodów z majątku Towarzystwa oraz z ofiarności publicznej (zbiórek publicznych) przeprowadzanych zgodnie z obowiązującymi przepisami;
@@ -451,6 +453,10 @@ W odpowiedzi na wyraźne życzenie, aby statut był możliwie prosty i wolny od 
 6. **Dodano brakującą klauzulę „mandat do wyboru nowych władz" w § 18 ust. 2** — bez niej statut dopuszczał kilkumiesięczną próżnię władzy między formalnym upływem kadencji a wyborem nowych władz (§ 22 ust. 2 pkt 2 dawał do 3 miesięcy na zwołanie zebrania wyborczego, a nic nie precyzowało, kto w tym czasie legalnie działa w imieniu Towarzystwa). Poprawka nie wydłuża kadencji ponad bezpieczne 5 lat — tylko zamyka tę lukę.
 
 Rdzeń wcześniej uzgodnionych mechanizmów pozostał nienaruszony: kadencja 5 lat, próg 2/3 do odwołania członków Zarządu/KR wyłącznie z enumeratywnych przyczyn stwierdzonych przez Komisję Rewizyjną, dwupoziomowe kworum Walnego Zebrania (z wyjątkami dla kluczowych uchwał), kooptacja do 1/3 składu oraz dwa równorzędne cele statutowe — sport strzelecki i kolekcjonerstwo broni.
+
+### 5. Zmiana trybu przyjmowania członków zwyczajnych
+
+Na wyraźne życzenie, tryb nabywania członkostwa zwyczajnego (§ 12) został zmieniony: zamiast uchwały Zarządu, o przyjęciu kandydata — po złożeniu deklaracji członkowskiej i opłaceniu wpisowego — decyduje jednoosobowo Prezes. Zmiana jest prawnie dopuszczalna (Ustawa o stowarzyszeniach nie wymaga kolegialności tej decyzji), ale koncentruje w rękach jednej osoby wpływ na skład przyszłego Walnego Zebrania — zob. komentarz redakcyjny przy § 12. Konsekwentnie zaktualizowano: § 21 pkt 6 (WZC ustala wysokość wpisowego), § 21 pkt 10 i § 12 ust. 4 (odwołanie od odmownej decyzji Prezesa do WZC), § 27 pkt 4 (Zarząd zachowuje wyłącznie kompetencję do wykluczania członków) oraz § 33 pkt 1 (wpisowe jako źródło majątku Towarzystwa).
 
 ---
 
