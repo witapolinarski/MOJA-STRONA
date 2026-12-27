@@ -148,7 +148,9 @@ Członek zwyczajny jest obowiązany do:
       e) zawinionej utraty pozwolenia na broń wydanego dla celów sportowych lub kolekcjonerskich w okolicznościach nie do pogodzenia z celami Towarzystwa.
 2. Decyzję o wykluczeniu podejmuje Prezes, po umożliwieniu członkowi złożenia wyjaśnień w wyznaczonym terminie, nie krótszym niż 7 dni. Decyzję wraz z uzasadnieniem i pouczeniem o prawie odwołania doręcza się członkowi listem poleconym lub pocztą elektroniczną, na ostatni adres wskazany przez członka. List nieodebrany uważa się za doręczony z upływem 14 dni od pierwszego zawiadomienia o przesyłce (awiza), a wiadomość elektroniczną — z dniem następującym po jej wysłaniu.
 3. Od decyzji Prezesa o wykluczeniu przysługuje odwołanie do najbliższego Walnego Zebrania Członków, w terminie 7 dni od dnia doręczenia decyzji. Odwołanie składa się Zarządowi na piśmie lub pocztą elektroniczną; do zachowania terminu wystarcza jego wysłanie. Decyzja o wykluczeniu nie jest wykonywana do czasu rozstrzygnięcia odwołania, a odwołujący się nie bierze udziału w głosowaniu nad nim.
-4. Uchwała Walnego Zebrania Członków rozstrzygająca odwołanie jest ostateczna. Wykluczenie następuje z upływem terminu na odwołanie albo z dniem uchwały Walnego Zebrania Członków utrzymującej decyzję.
+4. Uchwała Walnego Zebrania Członków rozstrzygająca odwołanie jest ostateczna. Wykluczenie następuje z upływem terminu na odwołanie albo z dniem uchwały Walnego Zebrania Członków utrzymującej decyzję, z zastrzeżeniem ust. 5.
+5. Wykluczenie członka Zarządu lub Komisji Rewizyjnej wymaga zatwierdzenia przez najbliższe Walne Zebranie Członków i następuje z dniem tej uchwały; do tego czasu zachowuje on mandat. Przepisów ust. 3 i 4 nie stosuje się, a zainteresowany może złożyć wyjaśnienia przed Walnym Zebraniem i nie bierze udziału w głosowaniu. Jeżeli sprawa dotyczy Prezesa, decyzję o wykluczeniu podejmuje Wiceprezes.
+6. Od doręczenia decyzji o wykluczeniu do czasu, gdy wykluczenie stanie się skuteczne albo decyzja upadnie, Prezes może ze względów bezpieczeństwa zawiesić członkowi prawo korzystania ze strzelnicy i broni Towarzystwa.
 
 ---
 
@@ -190,9 +192,9 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 4. rozpatrywanie i zatwierdzanie sprawozdań Zarządu i Komisji Rewizyjnej z działalności oraz sprawozdań finansowych;
 5. udzielanie Zarządowi absolutorium, na wniosek Komisji Rewizyjnej;
 6. ustalanie wysokości i trybu płatności składek członkowskich, wpisowego oraz innych świadczeń na rzecz Towarzystwa;
-7. podejmowanie uchwał w sprawie nabycia i zbycia nieruchomości oraz zaciągania zobowiązań przekraczających kwotę określoną uchwałą Walnego Zebrania Członków;
+7. podejmowanie uchwał w sprawie nabycia i zbycia nieruchomości oraz zaciągania zobowiązań przekraczających kwotę określoną uchwałą Walnego Zebrania Członków, a do czasu jej podjęcia — 50 000 zł;
 8. podejmowanie uchwał w sprawie podjęcia, zakresu i zakończenia działalności gospodarczej Towarzystwa;
-9. rozpatrywanie odwołań od decyzji Prezesa w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 15 ust. 3;
+9. rozpatrywanie odwołań od decyzji Prezesa w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 15 ust. 3, oraz zatwierdzanie wykluczenia członków Zarządu i Komisji Rewizyjnej, zgodnie z § 15 ust. 5;
 10. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku.
 
 **§ 20.**
@@ -230,7 +232,8 @@ Zarząd zwołuje Zwyczajne Walne Zebranie Członków:
 1. Uchwały w następujących sprawach wymagają większości kwalifikowanej 2/3 (dwóch trzecich) głosów:
    1) zmiana Statutu;
    2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, na zasadach określonych w § 28;
-   3) rozwiązanie Towarzystwa i przeznaczenie jego majątku.
+   3) rozwiązanie Towarzystwa i przeznaczenie jego majątku;
+   4) zatwierdzenie wykluczenia członka Zarządu lub Komisji Rewizyjnej (§ 15 ust. 5).
 2. Dla uchwał wskazanych w ust. 1 kworum określone w § 22 ust. 2 obowiązuje również w drugim terminie Walnego Zebrania Członków.
 
 > **Komentarz redakcyjny — kwalifikowana większość 2/3:** Próg 2/3 dla zmiany statutu i rozwiązania stowarzyszenia jest bardzo typowym, uznanym i powszechnie stosowanym rozwiązaniem w statutach polskich stowarzyszeń — nie budzi ryzyka prawnego. Zastosowanie identycznego progu (2/3) także do uchwały o odwołaniu członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji jest rozwiązaniem dalej idącym niż przeciętny statut (typowo stosuje się tu zwykłą większość), ale **jest prawnie dopuszczalne** — ustawa nie zakazuje statutowego podwyższenia wymaganej większości dla poszczególnych kategorii uchwał Walnego Zebrania, pod warunkiem, że takie odwołanie w ogóle jest możliwe (co jest tu zachowane — zob. § 28). Alternatywą, jeszcze bardziej restrykcyjną, byłby próg 3/4 — rozważano go, ale wybrano 2/3 jako rozwiązanie wyraźnie podwyższające próg w stosunku do zwykłej większości, a jednocześnie wciąż powszechnie uznawane w praktyce i mniej narażone na zarzut nadmiernego ograniczenia zwierzchnictwa Walnego Zebrania nad Zarządem, które mogłoby skłonić sąd rejestrowy do żądania wyjaśnień lub korekty.
@@ -263,7 +266,7 @@ Do kompetencji Zarządu należy w szczególności:
 
 1. kierowanie bieżącą działalnością Towarzystwa i reprezentowanie go na zewnątrz;
 2. realizacja uchwał Walnego Zebrania Członków;
-3. zarządzanie majątkiem i funduszami Towarzystwa oraz podejmowanie decyzji w sprawach majątkowych nieprzekraczających zakresu zwykłego zarządu i kwoty określonej uchwałą Walnego Zebrania Członków;
+3. zarządzanie majątkiem i funduszami Towarzystwa oraz podejmowanie decyzji w sprawach majątkowych nieprzekraczających zakresu zwykłego zarządu i kwoty określonej uchwałą Walnego Zebrania Członków, a do czasu jej podjęcia — 50 000 zł;
 4. zwoływanie Walnego Zebrania Członków;
 5. uchwalanie regulaminów wewnętrznych Towarzystwa, w tym regulaminu korzystania ze strzelnic, regulaminu zawodów i regulaminu dyscyplinarnego, o ile nie są one zastrzeżone do kompetencji innych władz;
 6. powoływanie i rozwiązywanie komisji, sekcji sportowych oraz innych jednostek organizacyjnych Towarzystwa;
@@ -279,6 +282,7 @@ Do kompetencji Zarządu należy w szczególności:
 3. Do składania oświadczeń woli w imieniu Towarzystwa, w tym do zaciągania zobowiązań majątkowych oraz zawierania umów, uprawnieni są dwaj członkowie Zarządu działający łącznie, w tym zawsze Prezes lub Wiceprezes. Jeżeli czynność nie dotyczy zobowiązania ani mienia o wartości przekraczającej 10 000 zł, wystarcza działanie samego Prezesa. Wartość czynności powiązanych liczy się łącznie, a przy świadczeniach okresowych — za cały czas trwania umowy, zaś przy umowie na czas nieoznaczony — za 12 miesięcy.
 4. Walne Zebranie Członków może w drodze uchwały przyznać członkom Zarządu wynagrodzenie za czynności wykonywane w związku z pełnioną funkcją.
 5. Zarząd może w drodze uchwały ustanawiać pełnomocników do prowadzenia określonych spraw Towarzystwa, w szczególności finansowych, zawierania umów oraz reprezentowania Towarzystwa w oznaczonych sprawach. Pełnomocnictwa udziela się na piśmie zgodnie z ust. 3; określa ono zakres umocowania i może być w każdym czasie odwołane. W umowach i sporach z członkiem Zarządu reprezentację Towarzystwa określa art. 11 ust. 4 Ustawy o stowarzyszeniach.
+6. Jeżeli Prezes nie może pełnić funkcji przez ponad 30 dni albo jego mandat wygasł, wszystkie jego kompetencje, w tym przyjmowanie i wykluczanie członków oraz samodzielne działanie, o którym mowa w ust. 3, wykonuje Wiceprezes. Okoliczność tę stwierdza uchwała Zarządu. Po wygaśnięciu mandatu Prezesa Zarząd w terminie 60 dni zwołuje Walne Zebranie Członków w celu wyboru Prezesa; funkcji Prezesa nie obejmuje się w drodze kooptacji.
 
 > **Komentarz redakcyjny:** § 27 ust. 4 realizuje wymóg art. 10 ust. 1 pkt 5a Ustawy o stowarzyszeniach, wprowadzony nowelizacją z 2015 r., zgodnie z którym statut powinien wprost określać, czy i w jaki sposób członkowie zarządu mogą otrzymywać wynagrodzenie za czynności wykonywane w związku z pełnioną funkcją. Pozostawienie tej kwestii bez uregulowania w statucie bywa kwestionowane przy rejestracji zmian statutu. (Dawny ust. 4, przewidujący dodatkową, kwalifikowaną uchwałę Zarządu dla transakcji majątkowych i nieruchomości, został usunięty w ramach przeglądu statutu jako zbędne powtórzenie kompetencji Walnego Zebrania Członków z § 19 pkt 7 — a wymóg obecności wszystkich członków Zarządu groził operacyjnym zablokowaniem ważnej transakcji przez nieobecność jednej osoby.)
 
