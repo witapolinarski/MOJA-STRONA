@@ -8,26 +8,20 @@
 
 **§ 1.**
 
-1. Towarzystwo działa pod nazwą „Towarzystwo Strzeleckie Silesia", zwane dalej „Towarzystwem".
-2. Towarzystwo może używać nazwy skróconej „TS Silesia" oraz odpowiadającej nazwie angielskiej w kontaktach międzynarodowych.
-3. Towarzystwo działa na podstawie:
-   1) ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (dalej „Ustawa o stowarzyszeniach"),
-   2) ustawy z dnia 25 czerwca 2010 r. o sporcie (dalej „Ustawa o sporcie"),
-   3) niniejszego Statutu
-   oraz z poszanowaniem przepisów ustawy z dnia 21 maja 1999 r. o broni i amunicji w zakresie, w jakim dotyczą one Towarzystwa i jego członków.
+1. Towarzystwo działa pod nazwą „Towarzystwo Strzeleckie Silesia", zwane dalej „Towarzystwem", i może używać skrótu „TS Silesia" oraz odpowiadającej nazwie angielskiej.
+2. Towarzystwo działa na podstawie ustawy z dnia 7 kwietnia 1989 r. – Prawo o stowarzyszeniach (dalej „Ustawa o stowarzyszeniach"), ustawy z dnia 25 czerwca 2010 r. o sporcie (dalej „Ustawa o sporcie") i niniejszego Statutu, z poszanowaniem przepisów ustawy z dnia 21 maja 1999 r. o broni i amunicji.
 
 **§ 2.**
 
-1. Towarzystwo posiada osobowość prawną, którą nabywa z dniem wpisu do Krajowego Rejestru Sądowego.
+1. Towarzystwo posiada osobowość prawną.
 2. Towarzystwo jest dobrowolnym, samorządnym, trwałym zrzeszeniem o celach niezarobkowych, działającym w zakresie kultury fizycznej i sportu oraz kolekcjonerstwa broni, zgodnie z celami statutowymi określonymi w § 8.
 3. Towarzystwo jest klubem sportowym w rozumieniu Ustawy o sporcie, dla którego działalność w zakresie sportu strzeleckiego jest podstawowym celem statutowym w rozumieniu tej ustawy.
 4. Niezależnie od ust. 3, Towarzystwo jest jednocześnie stowarzyszeniem o charakterze kolekcjonerskim w rozumieniu ustawy o broni i amunicji, dla którego kolekcjonerstwo broni, amunicji i militariów o wartości historycznej stanowi odrębny, w pełni samodzielny i równorzędny cel statutowy, realizowany obok celu sportowego określonego w ust. 3.
 
 **§ 3.**
 
-1. Terenem działania Towarzystwa jest obszar Rzeczypospolitej Polskiej, ze szczególnym uwzględnieniem województwa opolskiego i powiatu strzeleckiego.
-2. Dla realizacji swoich celów Towarzystwo może prowadzić działalność także poza granicami Rzeczypospolitej Polskiej, zgodnie z obowiązującymi przepisami.
-3. Siedzibą Towarzystwa jest Izbicko, adres: 47-180 Izbicko, ul. Gogolińska 8/2.
+1. Towarzystwo działa na obszarze Rzeczypospolitej Polskiej, ze szczególnym uwzględnieniem województwa opolskiego i powiatu strzeleckiego, a dla realizacji swoich celów może działać także za granicą.
+2. Siedzibą Towarzystwa jest Izbicko, adres: 47-180 Izbicko, ul. Gogolińska 8/2.
 
 **§ 4.**
 
@@ -35,13 +29,11 @@ Czas trwania Towarzystwa jest nieograniczony.
 
 **§ 5.**
 
-1. Towarzystwo może być członkiem Polskiego Związku Strzelectwa Sportowego (PZSS), okręgowych związków strzelectwa sportowego oraz innych krajowych i międzynarodowych organizacji o podobnych celach statutowych, o ile ich cele nie są sprzeczne z celami Towarzystwa, a decyzję w tym przedmiocie podejmuje Zarząd lub Walne Zebranie Członków zgodnie z kompetencjami określonymi w niniejszym Statucie.
-2. Towarzystwo opiera swoją działalność na pracy społecznej członków; do prowadzenia swoich spraw może zatrudniać pracowników, w tym własnych członków, oraz powoływać biuro Towarzystwa.
+Towarzystwo może być członkiem Polskiego Związku Strzelectwa Sportowego (PZSS), okręgowych związków strzelectwa sportowego oraz innych krajowych i międzynarodowych organizacji o podobnych celach statutowych, niesprzecznych z celami Towarzystwa.
 
 **§ 6.**
 
-1. Towarzystwo posiada własną pieczęć, odznaki, sztandar oraz barwy, które może ustanawiać Zarząd, z zachowaniem obowiązujących przepisów.
-2. Towarzystwo może ustanawiać i przyznawać odznaki, dyplomy i wyróżnienia honorowe osobom fizycznym i prawnym zasłużonym dla realizacji celów Towarzystwa.
+Towarzystwo może posiadać pieczęć, odznaki, sztandar i barwy, ustanawiane przez Zarząd, oraz przyznawać odznaki, dyplomy i wyróżnienia honorowe osobom fizycznym i prawnym zasłużonym dla jego celów.
 
 **§ 7.**
 
@@ -89,9 +81,7 @@ Towarzystwo realizuje swoje cele poprzez:
 
 **§ 10.**
 
-1. Towarzystwo może prowadzić działalność gospodarczą, służącą wyłącznie realizacji jego celów statutowych, na zasadach określonych w odrębnych przepisach, w szczególności w Ustawie o sporcie.
-2. Dochód z działalności gospodarczej Towarzystwa służy wyłącznie realizacji celów statutowych i nie może być przeznaczony do podziału między członków Towarzystwa.
-3. Decyzję o podjęciu działalności gospodarczej, określeniu jej przedmiotu (w tym kodów PKD) oraz o jej zakończeniu podejmuje Walne Zebranie Członków w drodze uchwały.
+Towarzystwo może prowadzić działalność gospodarczą, służącą wyłącznie realizacji jego celów statutowych, na zasadach określonych w przepisach prawa.
 
 ---
 
@@ -99,30 +89,25 @@ Towarzystwo realizuje swoje cele poprzez:
 
 **§ 11.**
 
-Członkowie Towarzystwa dzielą się na:
-
-1. członków zwyczajnych;
-2. członków wspierających;
-3. członków honorowych.
+Towarzystwo ma członków zwyczajnych, wspierających i honorowych.
 
 **§ 12.**
 
 1. Członkiem zwyczajnym Towarzystwa może być osoba fizyczna, w tym obywatel innego państwa, posiadająca pełną zdolność do czynności prawnych, która złoży pisemną (w tym elektroniczną) deklarację członkowską, zaakceptuje Statut, opłaci wpisowe w wysokości ustalonej przez Walne Zebranie Członków i zostanie przyjęta w poczet członków jednoosobową decyzją Prezesa.
-2. Małoletni w wieku od 16 do 18 lat, posiadający ograniczoną zdolność do czynności prawnych, mogą być członkami zwyczajnymi Towarzystwa i korzystać z czynnego i pasywnego prawa wyborczego, z zastrzeżeniem, że w składzie Zarządu większość muszą stanowić osoby o pełnej zdolności do czynności prawnych.
+2. Członkami zwyczajnymi mogą być także małoletni w wieku od 16 do 18 lat z ograniczoną zdolnością do czynności prawnych, z czynnym i biernym prawem wyborczym, przy czym w Zarządzie większość muszą stanowić osoby o pełnej zdolności do czynności prawnych.
 3. Małoletni poniżej 16 lat mogą, za pisemną zgodą przedstawicieli ustawowych, być członkami Towarzystwa bez prawa udziału w głosowaniu na Walnym Zebraniu Członków oraz bez prawa wybierania i bycia wybieranym do władz Towarzystwa.
-4. Od odmownej decyzji Prezesa w przedmiocie przyjęcia w poczet członków, kandydatowi przysługuje odwołanie do Walnego Zebrania Członków, w terminie 30 dni od dnia doręczenia decyzji wraz z uzasadnieniem. Uchwała Walnego Zebrania Członków jest ostateczna.
+4. Od odmownej decyzji Prezesa kandydatowi przysługuje odwołanie do Walnego Zebrania Członków w terminie 30 dni od dnia doręczenia decyzji wraz z uzasadnieniem. Uchwała Walnego Zebrania Członków jest ostateczna.
 
 **§ 13.**
 
 Członek zwyczajny ma prawo w szczególności do:
 
-1. czynnego i pasywnego prawa wyborczego do władz Towarzystwa, z zastrzeżeniem § 12 ust. 2–3;
+1. czynnego i biernego prawa wyborczego do władz Towarzystwa, z zastrzeżeniem § 12 ust. 2–3;
 2. uczestniczenia w Walnym Zebraniu Członków z głosem decydującym;
 3. korzystania z obiektów, urządzeń, sprzętu sportowego oraz pomocy szkoleniowej Towarzystwa, na zasadach określonych przez Zarząd;
 4. uczestniczenia w zawodach, szkoleniach i innych imprezach organizowanych przez Towarzystwo;
 5. otrzymania, na swój wniosek, zaświadczenia o członkostwie w Towarzystwie oraz innych dokumentów wymaganych przepisami, w tym dla celów postępowania o wydanie pozwolenia na broń;
-6. zgłaszania wniosków i uwag dotyczących działalności Towarzystwa oraz zaskarżania uchwał i decyzji władz Towarzystwa na zasadach określonych w niniejszym Statucie;
-7. korzystania z innych uprawnień wynikających z działalności Towarzystwa.
+6. zgłaszania wniosków i uwag dotyczących działalności Towarzystwa oraz zaskarżania uchwał i decyzji władz Towarzystwa na zasadach określonych w niniejszym Statucie.
 
 **§ 14.**
 
@@ -136,15 +121,14 @@ Członek zwyczajny jest obowiązany do:
 
 **§ 15.**
 
-1. Członkiem wspierającym może być osoba fizyczna lub prawna, zainteresowana działalnością Towarzystwa, która zadeklaruje na jego rzecz pomoc finansową, rzeczową lub organizacyjną i zostanie przyjęta przez Zarząd w drodze uchwały, na podstawie pisemnej deklaracji.
-2. Osoba prawna działa w Towarzystwie przez swojego przedstawiciela.
-3. Członek wspierający ma prawo uczestniczyć, z głosem doradczym, w Walnym Zebraniu Członków oraz zgłaszać wnioski i postulaty, nie posiada natomiast czynnego i pasywnego prawa wyborczego.
-4. Członek wspierający jest obowiązany wywiązywać się z zadeklarowanych świadczeń oraz przestrzegać postanowień Statutu.
+1. Członkiem wspierającym może być osoba fizyczna lub prawna, która zadeklaruje pomoc finansową, rzeczową lub organizacyjną i na podstawie pisemnej deklaracji zostanie przyjęta uchwałą Zarządu.
+2. Członek wspierający ma prawo uczestniczyć, z głosem doradczym, w Walnym Zebraniu Członków oraz zgłaszać wnioski i postulaty, nie posiada natomiast czynnego i biernego prawa wyborczego.
+3. Członek wspierający jest obowiązany wywiązywać się z zadeklarowanych świadczeń oraz przestrzegać postanowień Statutu.
 
 **§ 16.**
 
 1. Członkiem honorowym może być osoba fizyczna szczególnie zasłużona dla realizacji celów Towarzystwa, której godność tę przyzna Walne Zebranie Członków na wniosek Zarządu.
-2. Członek honorowy posiada prawa członka zwyczajnego, z wyjątkiem czynnego i pasywnego prawa wyborczego, chyba że jest jednocześnie członkiem zwyczajnym, oraz jest zwolniony z obowiązku opłacania składek członkowskich.
+2. Członek honorowy posiada prawa członka zwyczajnego, z wyjątkiem czynnego i biernego prawa wyborczego, chyba że jest jednocześnie członkiem zwyczajnym, oraz jest zwolniony z obowiązku opłacania składek członkowskich.
 
 **§ 17.**
 
@@ -167,22 +151,15 @@ Członek zwyczajny jest obowiązany do:
 
 **§ 18.**
 
-1. Władzami Towarzystwa są:
-   1) Walne Zebranie Członków;
-   2) Zarząd;
-   3) Komisja Rewizyjna.
-2. Kadencja władz Towarzystwa, o których mowa w ust. 1 pkt 2–3, trwa 5 (pięć) lat, licząc od dnia wyboru. Mandat ustępujących władz wygasa z dniem wyboru nowych władz przez najbliższe sprawozdawczo-wyborcze Walne Zebranie Członków, o którym mowa w § 22 ust. 2 pkt 2, nie później jednak niż po upływie 3 miesięcy od dnia zakończenia kadencji.
+1. Władzami Towarzystwa są Walne Zebranie Członków, Zarząd i Komisja Rewizyjna.
+2. Kadencja Zarządu i Komisji Rewizyjnej trwa 5 (pięć) lat, licząc od dnia wyboru. Mandat ustępujących władz wygasa z dniem wyboru nowych władz przez najbliższe sprawozdawczo-wyborcze Walne Zebranie Członków, o którym mowa w § 22 pkt 2, nie później jednak niż po upływie 3 miesięcy od dnia zakończenia kadencji.
 3. Członkowie władz Towarzystwa pełnią swoje funkcje społecznie, z zastrzeżeniem § 28 ust. 4.
 4. Jeżeli Statut nie stanowi inaczej, uchwały władz Towarzystwa podejmowane są w głosowaniu jawnym, zwykłą większością głosów, w obecności co najmniej połowy osób uprawnionych do głosowania (kworum); Walne Zebranie Członków może uchwalić głosowanie tajne dla poszczególnych spraw, a wybory do władz Towarzystwa odbywają się w głosowaniu tajnym, chyba że Walne Zebranie Członków postanowi inaczej jednomyślnie.
 5. Nie można być jednocześnie członkiem Zarządu i Komisji Rewizyjnej.
 
 **§ 19.**
 
-1. Mandat członka władz Towarzystwa wygasa przed upływem kadencji w przypadku:
-   1) śmierci;
-   2) pisemnej rezygnacji;
-   3) odwołania zgodnie z postanowieniami niniejszego Statutu;
-   4) utraty członkostwa w Towarzystwie.
+1. Mandat członka władz Towarzystwa wygasa przed upływem kadencji wskutek śmierci, pisemnej rezygnacji, odwołania albo utraty członkostwa w Towarzystwie.
 2. W razie wygaśnięcia mandatu członka Zarządu lub Komisji Rewizyjnej w trakcie kadencji, organ ten jest uprawniony do uzupełnienia swojego składu w drodze kooptacji, spośród członków zwyczajnych Towarzystwa, w liczbie nieprzekraczającej jednej trzeciej (1/3) liczby członków danego organu pochodzących z wyboru Walnego Zebrania Członków. Kooptacja wymaga zatwierdzenia przez najbliższe Walne Zebranie Członków; do tego czasu osoba dokooptowana wykonuje wszelkie prawa i obowiązki członka danego organu.
 3. Jeżeli liczba wakatów przekracza limit określony w ust. 2, Zarząd jest obowiązany zwołać Nadzwyczajne Walne Zebranie Członków w celu uzupełnienia składu władz w drodze wyborów, w terminie 60 dni od dnia powstania takiej sytuacji.
 
@@ -211,10 +188,10 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 
 **§ 22.**
 
-1. Walne Zebranie Członków może być zwyczajne lub nadzwyczajne.
-2. Zwyczajne Walne Zebranie Członków jest:
-   1) **sprawozdawcze** — zwoływane przez Zarząd raz w roku, nie później niż do dnia 30 czerwca roku następującego po roku, którego sprawozdanie dotyczy;
-   2) **sprawozdawczo-wyborcze** — zwoływane przez Zarząd raz na kadencję władz, nie później niż w ciągu 3 miesięcy od dnia zakończenia kadencji.
+Zarząd zwołuje Zwyczajne Walne Zebranie Członków:
+
+1. **sprawozdawcze** — raz w roku, nie później niż do dnia 30 czerwca roku następującego po roku, którego sprawozdanie dotyczy;
+2. **sprawozdawczo-wyborcze** — raz na kadencję władz, nie później niż w ciągu 3 miesięcy od dnia jej zakończenia.
 
 **§ 23.**
 
@@ -230,8 +207,6 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 1. O terminie, miejscu i porządku obrad Walnego Zebrania Członków Zarząd powiadamia członków pisemnie lub za pomocą środków komunikacji elektronicznej (na adres wskazany przez członka), nie później niż 21 dni przed terminem Zebrania, z zastrzeżeniem § 29 ust. 4.
 2. Walne Zebranie Członków jest władne do podejmowania uchwał w pierwszym terminie przy obecności co najmniej połowy (1/2) ogólnej liczby członków zwyczajnych uprawnionych do głosowania.
 3. W razie braku kworum w pierwszym terminie, Walne Zebranie Członków odbywa się w drugim terminie, wyznaczonym w tym samym dniu 30 minut później, i jest wówczas władne do podejmowania uchwał bez względu na liczbę obecnych członków uprawnionych do głosowania — z wyjątkiem spraw wskazanych w § 25 ust. 2, dla których wymóg kworum obowiązuje również w drugim terminie.
-4. Uchwały Walnego Zebrania Członków zapadają zwykłą większością głosów, chyba że Statut wymaga większości kwalifikowanej.
-5. Zasady określone w ust. 1–4 mają zastosowanie odpowiednio do Nadzwyczajnego Walnego Zebrania Członków.
 
 **§ 25.**
 
@@ -239,7 +214,7 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
    1) zmiana Statutu;
    2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, na zasadach określonych w § 29;
    3) rozwiązanie Towarzystwa i przeznaczenie jego majątku.
-2. Dla uchwał wskazanych w ust. 1, wymóg kworum określony w § 24 ust. 2 (obecność co najmniej 1/2 ogólnej liczby członków zwyczajnych) obowiązuje również w drugim terminie Walnego Zebrania Członków — nie stosuje się w tym zakresie obniżenia (zniesienia) kworum przewidzianego w § 24 ust. 3.
+2. Dla uchwał wskazanych w ust. 1 kworum określone w § 24 ust. 2 obowiązuje również w drugim terminie Walnego Zebrania Członków.
 
 ### B. Zarząd
 
@@ -256,20 +231,19 @@ Do kompetencji Zarządu należy w szczególności:
 1. kierowanie bieżącą działalnością Towarzystwa i reprezentowanie go na zewnątrz;
 2. realizacja uchwał Walnego Zebrania Członków;
 3. zarządzanie majątkiem i funduszami Towarzystwa oraz podejmowanie decyzji w sprawach majątkowych nieprzekraczających zakresu zwykłego zarządu i kwoty określonej uchwałą Walnego Zebrania Członków;
-4. (przyjmowanie i wykluczanie członków zwyczajnych nie należy do kompetencji Zarządu — decyduje o nich jednoosobowo Prezes, zgodnie z § 12 ust. 1 i § 17);
-5. zwoływanie Walnego Zebrania Członków;
-6. uchwalanie regulaminów wewnętrznych Towarzystwa, w tym regulaminu korzystania ze strzelnic, regulaminu zawodów i regulaminu dyscyplinarnego, o ile nie są one zastrzeżone do kompetencji innych władz;
-7. powoływanie i rozwiązywanie komisji, sekcji sportowych oraz innych jednostek organizacyjnych Towarzystwa;
-8. prowadzenie dokumentacji Towarzystwa, w tym ewidencji członków, oraz wydawanie zaświadczeń o członkostwie i opiniowanie wniosków członków w sprawach wymagających stanowiska Towarzystwa, w tym w postępowaniach o wydanie pozwolenia na broń;
-9. składanie Walnemu Zebraniu Członków sprawozdań z działalności Towarzystwa;
-10. podejmowanie decyzji we wszystkich sprawach niezastrzeżonych do kompetencji innych władz Towarzystwa.
+4. zwoływanie Walnego Zebrania Członków;
+5. uchwalanie regulaminów wewnętrznych Towarzystwa, w tym regulaminu korzystania ze strzelnic, regulaminu zawodów i regulaminu dyscyplinarnego, o ile nie są one zastrzeżone do kompetencji innych władz;
+6. powoływanie i rozwiązywanie komisji, sekcji sportowych oraz innych jednostek organizacyjnych Towarzystwa;
+7. prowadzenie dokumentacji Towarzystwa, w tym ewidencji członków, oraz wydawanie zaświadczeń o członkostwie i opiniowanie wniosków członków w sprawach wymagających stanowiska Towarzystwa, w tym w postępowaniach o wydanie pozwolenia na broń;
+8. składanie Walnemu Zebraniu Członków sprawozdań z działalności Towarzystwa;
+9. podejmowanie decyzji we wszystkich sprawach niezastrzeżonych do kompetencji innych władz Towarzystwa.
 
 **§ 28.**
 
 1. Posiedzenia Zarządu odbywają się w miarę potrzeb, nie rzadziej niż raz na kwartał.
 2. Uchwały Zarządu zapadają zwykłą większością głosów, w obecności co najmniej połowy jego członków, w tym Prezesa lub Wiceprezesa; w razie równości głosów decyduje głos Prezesa.
 3. Do składania oświadczeń woli w imieniu Towarzystwa, w tym do zaciągania zobowiązań majątkowych oraz zawierania umów, uprawnieni są dwaj członkowie Zarządu działający łącznie, w tym zawsze Prezes lub Wiceprezes.
-4. Za czynności wykonywane w związku z pełnioną funkcją Walne Zebranie Członków może, w drodze uchwały, przyznać członkom Zarządu wynagrodzenie, z zachowaniem zasady, że działalność Towarzystwa nie jest nastawiona na osiąganie zysku, a ewentualne wynagrodzenie nie może mieć charakteru udziału w zysku Towarzystwa.
+4. Walne Zebranie Członków może w drodze uchwały przyznać członkom Zarządu wynagrodzenie za czynności wykonywane w związku z pełnioną funkcją.
 
 **§ 29.**
 
@@ -308,20 +282,12 @@ Do kompetencji Komisji Rewizyjnej należy w szczególności:
 
 **§ 32.**
 
-Majątek Towarzystwa powstaje z:
-
-1. składek członkowskich i wpisowego;
-2. darowizn, spadków, zapisów;
-3. dotacji, subwencji, grantów oraz środków pochodzących z funduszy publicznych (krajowych i unijnych);
-4. dochodów z majątku Towarzystwa oraz z ofiarności publicznej (zbiórek publicznych) przeprowadzanych zgodnie z obowiązującymi przepisami;
-5. dochodów z działalności gospodarczej, o ile Towarzystwo taką działalność podejmie, prowadzonej zgodnie z § 10;
-6. innych wpływów zgodnych z obowiązującymi przepisami.
+Majątek Towarzystwa powstaje ze składek członkowskich i wpisowego, darowizn, spadków, zapisów, dotacji, subwencji i grantów (w tym ze środków publicznych krajowych i unijnych), dochodów z majątku Towarzystwa, ofiarności publicznej, działalności gospodarczej (§ 10) oraz innych wpływów zgodnych z prawem.
 
 **§ 33.**
 
 1. Cały dochód Towarzystwa, w tym dochód z działalności gospodarczej, jeśli jest prowadzona, służy wyłącznie realizacji celów statutowych i nie może być przeznaczony do podziału między członków Towarzystwa.
-2. Zasady i sposób reprezentowania Towarzystwa oraz zaciągania w jego imieniu zobowiązań majątkowych określa § 28 ust. 3.
-3. Rokiem obrachunkowym Towarzystwa jest rok kalendarzowy.
+2. Rokiem obrachunkowym Towarzystwa jest rok kalendarzowy.
 
 ---
 
@@ -329,9 +295,9 @@ Majątek Towarzystwa powstaje z:
 
 **§ 34.**
 
-1. Zmiana Statutu Towarzystwa wymaga uchwały Walnego Zebrania Członków, podjętej większością 2/3 głosów, przy kworum określonym w § 25 ust. 2.
+1. Zmiana Statutu wymaga uchwały Walnego Zebrania Członków podjętej zgodnie z § 25.
 2. Projekt zmiany Statutu może zgłosić Zarząd, Komisja Rewizyjna lub grupa co najmniej 1/5 ogólnej liczby członków zwyczajnych Towarzystwa.
-3. Treść proponowanych zmian Statutu musi być podana w zawiadomieniu o terminie i porządku obrad Walnego Zebrania Członków, zgodnie z § 24 ust. 1.
+3. Treść proponowanych zmian Statutu podaje się w zawiadomieniu o Walnym Zebraniu Członków.
 
 ---
 
@@ -339,11 +305,10 @@ Majątek Towarzystwa powstaje z:
 
 **§ 35.**
 
-1. Uchwałę o rozwiązaniu Towarzystwa podejmuje Walne Zebranie Członków większością 2/3 głosów, przy kworum określonym w § 25 ust. 2.
+1. Uchwałę o rozwiązaniu Towarzystwa podejmuje Walne Zebranie Członków zgodnie z § 25.
 2. Uchwała o rozwiązaniu Towarzystwa określa sposób jego likwidacji oraz cel, na jaki zostanie przeznaczony majątek Towarzystwa.
-3. Likwidatorami Towarzystwa są członkowie Zarządu, o ile Walne Zebranie Członków nie wyznaczy do tej funkcji innych osób.
-4. Majątek pozostały po zaspokojeniu zobowiązań Towarzystwa przeznacza się na cele społecznie użyteczne, zbliżone do celów statutowych Towarzystwa określonych w § 8, wskazane w uchwale o rozwiązaniu Towarzystwa, w szczególności na rzecz innego klubu strzeleckiego zrzeszonego w PZSS, okręgowego związku strzelectwa sportowego lub Polskiego Związku Strzelectwa Sportowego.
-5. Broń, amunicja oraz inne przedmioty, których posiadanie wymaga zezwolenia, podlegają zagospodarowaniu zgodnie z przepisami ustawy o broni i amunicji oraz innymi właściwymi przepisami, pod nadzorem likwidatora oraz właściwych organów.
+3. Majątek pozostały po zaspokojeniu zobowiązań Towarzystwa przeznacza się na cele społecznie użyteczne, zbliżone do celów statutowych Towarzystwa określonych w § 8, wskazane w uchwale o rozwiązaniu Towarzystwa, w szczególności na rzecz innego klubu strzeleckiego zrzeszonego w PZSS, okręgowego związku strzelectwa sportowego lub Polskiego Związku Strzelectwa Sportowego.
+4. Broń, amunicja oraz inne przedmioty, których posiadanie wymaga zezwolenia, podlegają zagospodarowaniu zgodnie z przepisami ustawy o broni i amunicji, pod nadzorem likwidatora.
 
 ---
 
@@ -351,9 +316,8 @@ Majątek Towarzystwa powstaje z:
 
 **§ 36.**
 
-1. Statut niniejszy został uchwalony przez Zebranie Założycielskie Towarzystwa Strzeleckiego Silesia, które odbyło się w dniu ____________ 20___ r. w Izbicku.
-2. Statut wchodzi w życie z dniem uchwalenia, z zastrzeżeniem, że prawa i obowiązki wynikające z osobowości prawnej Towarzystwo nabywa z dniem wpisu do Krajowego Rejestru Sądowego.
+Statut uchwaliło Zebranie Założycielskie Towarzystwa Strzeleckiego Silesia w Izbicku w dniu ____________ 20___ r.
 
 **§ 37.**
 
-W sprawach nieuregulowanych niniejszym Statutem zastosowanie mają przepisy Ustawy o stowarzyszeniach, Ustawy o sporcie oraz inne właściwe przepisy prawa.
+W sprawach nieuregulowanych Statutem stosuje się przepisy Ustawy o stowarzyszeniach, Ustawy o sporcie i inne właściwe przepisy prawa.
