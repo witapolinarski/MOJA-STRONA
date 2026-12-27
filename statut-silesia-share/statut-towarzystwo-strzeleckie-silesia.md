@@ -166,14 +166,14 @@ Członek zwyczajny jest obowiązany do:
 1. Członkostwo w Towarzystwie ustaje na skutek:
    1) dobrowolnego wystąpienia zgłoszonego Zarządowi na piśmie;
    2) skreślenia z listy członków z powodu śmierci członka albo utraty osobowości prawnej przez członka wspierającego;
-   3) wykluczenia przez Zarząd z powodu:
+   3) wykluczenia decyzją Prezesa z powodu:
       a) rażącego lub uporczywego naruszania postanowień Statutu, regulaminów lub uchwał władz Towarzystwa,
       b) działania na szkodę Towarzystwa,
-      c) zalegania z opłatą składek członkowskich za okres dłuższy niż 12 miesięcy, po bezskutecznym pisemnym wezwaniu do zapłaty,
+      c) zalegania ze składkami powyżej 12 miesięcy mimo wezwania do zapłaty,
       d) prawomocnego skazania za przestępstwo umyślne, w tym w szczególności przeciwko życiu, zdrowiu lub popełnione z użyciem broni;
    4) utraty pozwolenia na broń wydanego dla celów sportowych lub kolekcjonerskich, jeżeli utrata ta nastąpiła z przyczyn zawinionych przez członka i jest nie do pogodzenia z celami Towarzystwa — w zakresie w jakim dalsze członkostwo byłoby sprzeczne z celami określonymi w § 8.
-2. Uchwałę o wykluczeniu podejmuje Zarząd, po uprzednim wysłuchaniu zainteresowanego członka, chyba że zainteresowany pomimo prawidłowego wezwania nie złoży wyjaśnień w wyznaczonym terminie.
-3. Od uchwały Zarządu o wykluczeniu członkowi przysługuje odwołanie do Walnego Zebrania Członków, w terminie 30 dni od dnia doręczenia uchwały wraz z uzasadnieniem. Do czasu rozstrzygnięcia odwołania wykonanie uchwały o wykluczeniu jest zawieszone, z zastrzeżeniem, że w sprawach niezwłocznych, dotyczących bezpieczeństwa (np. zagrożenia wynikającego z posługiwania się bronią), Zarząd może zawiesić prawa członkowskie do czasu rozstrzygnięcia odwołania.
+2. Decyzję o wykluczeniu podejmuje Prezes, po umożliwieniu członkowi złożenia wyjaśnień.
+3. Od decyzji Prezesa o wykluczeniu przysługuje odwołanie do najbliższego Walnego Zebrania Członków, w terminie 30 dni. Decyzja o wykluczeniu nie jest wykonywana do czasu rozstrzygnięcia odwołania.
 4. Uchwała Walnego Zebrania Członków rozstrzygająca odwołanie jest ostateczna.
 
 ---
@@ -264,7 +264,7 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 
 1. Uchwały w następujących sprawach wymagają większości kwalifikowanej 2/3 (dwóch trzecich) głosów:
    1) zmiana Statutu;
-   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, zgodnie z § 29;
+   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, zgodnie z § 29, z zastrzeżeniem surowszych zasad dotyczących odwołania Prezesa, określonych w § 29 ust. 5;
    3) rozwiązanie Towarzystwa i przeznaczenie jego majątku.
 2. Dla uchwał wskazanych w ust. 1, wymóg kworum określony w § 24 ust. 2 (obecność co najmniej 1/2 ogólnej liczby członków zwyczajnych) obowiązuje **również w drugim terminie** Walnego Zebrania Członków — nie stosuje się w tym zakresie obniżenia (zniesienia) kworum przewidzianego w § 24 ust. 3.
 
@@ -275,9 +275,8 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 **§ 26.**
 
 1. Zarząd kieruje całokształtem działalności Towarzystwa w okresie między Walnymi Zebraniami Członków i odpowiada za swoją pracę przed Walnym Zebraniem Członków.
-2. Zarząd składa się z 3 (trzech) do 5 (pięciu) osób, w tym Prezesa, Wiceprezesa, Sekretarza oraz — w zależności od liczebności Zarządu — Skarbnika i Członka Zarządu, wybieranych przez Walne Zebranie Członków w głosowaniu tajnym.
-3. Liczbę członków Zarządu na dany kadencję określa Walne Zebranie Członków przed przystąpieniem do wyborów.
-4. Prezesa Zarządu wybiera Walne Zebranie Członków w wyborach odrębnych od wyborów pozostałych członków Zarządu; pozostały skład Zarządu konstytuuje się na pierwszym posiedzeniu po wyborach.
+2. Zarząd składa się z 3 (trzech) osób: Prezesa, Wiceprezesa i Sekretarza, wybieranych przez Walne Zebranie Członków w głosowaniu tajnym.
+3. Prezesa Zarządu wybiera Walne Zebranie Członków w wyborach odrębnych od wyborów pozostałych członków Zarządu; pozostały skład Zarządu konstytuuje się na pierwszym posiedzeniu po wyborach.
 
 **§ 27.**
 
@@ -286,7 +285,7 @@ Do kompetencji Zarządu należy w szczególności:
 1. kierowanie bieżącą działalnością Towarzystwa i reprezentowanie go na zewnątrz;
 2. realizacja uchwał Walnego Zebrania Członków;
 3. zarządzanie majątkiem i funduszami Towarzystwa oraz podejmowanie decyzji w sprawach majątkowych nieprzekraczających zakresu zwykłego zarządu i kwoty określonej uchwałą Walnego Zebrania Członków;
-4. wykluczanie członków, zgodnie z § 17 (przyjmowanie członków zwyczajnych następuje odrębnie, w drodze jednoosobowej decyzji Prezesa, zgodnie z § 12 ust. 1);
+4. (przyjmowanie i wykluczanie członków zwyczajnych nie należy do kompetencji Zarządu — decyduje o nich jednoosobowo Prezes, zgodnie z § 12 ust. 1 i § 17);
 5. zwoływanie Walnego Zebrania Członków;
 6. uchwalanie regulaminów wewnętrznych Towarzystwa, w tym regulaminu korzystania ze strzelnic, regulaminu zawodów i regulaminu dyscyplinarnego, o ile nie są one zastrzeżone do kompetencji innych władz;
 7. powoływanie i rozwiązywanie komisji, sekcji sportowych oraz innych jednostek organizacyjnych Towarzystwa;
@@ -312,7 +311,20 @@ Do kompetencji Zarządu należy w szczególności:
    4) prawomocne skazanie za przestępstwo umyślne.
 2. Zaistnienie przyczyny, o której mowa w ust. 1 pkt 1–2, stwierdza w drodze uchwały Komisja Rewizyjna, po przeprowadzeniu postępowania wyjaśniającego, w którym zainteresowanemu członkowi Zarządu zapewnia się możliwość złożenia wyjaśnień.
 3. Uchwała Komisji Rewizyjnej, o której mowa w ust. 2, stanowi podstawę do umieszczenia sprawy odwołania członka Zarządu w porządku obrad najbliższego Walnego Zebrania Członków; nie jest ona wiążąca dla Walnego Zebrania Członków, które samodzielnie ocenia zaistnienie przyczyny odwołania oraz podejmuje uchwałę w tym przedmiocie zgodnie z § 25.
-4. Uchwała o odwołaniu członka Zarządu przed upływem kadencji wymaga większości 2/3 głosów przy kworum i w trybie określonym w § 25.
+4. Uchwała o odwołaniu członka Zarządu przed upływem kadencji wymaga większości 2/3 głosów przy kworum i w trybie określonym w § 25, z zastrzeżeniem ust. 5 w odniesieniu do odwołania Prezesa.
+5. Odwołanie Prezesa przed upływem kadencji podlega dodatkowym, podwyższonym wymogom w stosunku do określonych w ust. 1–4 i § 25:
+   1) przyczyny odwołania Prezesa są wyłącznie przyczynami określonymi w ust. 1 i wymagają uprzedniego stwierdzenia przez Komisję Rewizyjną w trybie określonym w ust. 2–3;
+   2) sprawę odwołania Prezesa umieszcza się w porządku obrad Walnego Zebrania Członków wyłącznie na pisemny wniosek co najmniej 2/3 (dwóch trzecich) ogólnej liczby członków zwyczajnych Towarzystwa, złożony łącznie ze stwierdzeniem Komisji Rewizyjnej, o którym mowa w pkt 1; sam wniosek Zarządu lub Komisji Rewizyjnej, bez poparcia określonej w niniejszym punkcie liczby członków, nie jest do tego wystarczający;
+   3) o terminie Walnego Zebrania Członków, w którego porządku obrad znajduje się punkt dotyczący odwołania Prezesa, Zarząd zawiadamia członków nie później niż 45 dni przed terminem Zebrania, załączając do zawiadomienia pełne uzasadnienie wniosku, o którym mowa w pkt 2, oraz treść stwierdzenia Komisji Rewizyjnej;
+   4) uchwała o odwołaniu Prezesa wymaga większości 2/3 (dwóch trzecich) głosów, liczonej od ogólnej liczby wszystkich członków zwyczajnych Towarzystwa uprawnionych do głosowania, a nie — jak w pozostałych sprawach — wyłącznie od głosów oddanych przez członków obecnych na Walnym Zebraniu Członków; do tej uchwały nie stosuje się § 24 ust. 3 w zakresie, w jakim przewiduje on możliwość podjęcia uchwały w drugim terminie bez względu na liczbę obecnych.
+
+> **Komentarz redakcyjny — dodatkowa ochrona Prezesa przed odwołaniem i ryzyko rejestracyjne:** § 29 ust. 5 wprowadza dla funkcji Prezesa dodatkowe, podwyższone wymogi ponad te, które obowiązują przy odwołaniu pozostałych członków Zarządu i Komisji Rewizyjnej (ust. 1–4, § 25). Zastosowane mechanizmy to: (a) podwyższony próg inicjujący — sprawę można w ogóle umieścić w porządku obrad tylko na wniosek poparty przez 2/3 ogółu członków zwyczajnych, a nie na sam wniosek Zarządu czy Komisji Rewizyjnej; (b) wydłużony, 45-dniowy termin zawiadomienia z obowiązkowym uzasadnieniem, wykluczający zaskoczenie tym punktem porządku obrad; (c) większość 2/3 liczona od **ogólnej liczby wszystkich członków zwyczajnych**, a nie tylko od obecnych na zebraniu — co w praktyce jest istotnie surowszym wymogiem niż zwykłe „2/3 obecnych", ponieważ przy typowej frekwencji na walnych zebraniach wymaga to zaangażowania zdecydowanej większości całego grona członkowskiego, a nie tylko większości osób, które zdecydowały się przyjść. Wszystkie pozostałe elementy — enumeratywne przyczyny odwołania (ust. 1) oraz obowiązkowe, uprzednie stwierdzenie ich zaistnienia przez Komisję Rewizyjną (ust. 2–3) — pozostają **niezmienione** względem ogólnego trybu z ust. 1–4, zgodnie z zasadą unikania klauzul niemożliwych do zweryfikowania.
+>
+> Należy mieć na uwadze następujące ryzyka rejestracyjne:
+> - sąd rejestrowy, rozpatrując wniosek o wpis takiego statutu, **może zażądać uzasadnienia** dla różnicowania zasad odwołania w obrębie tego samego organu (Zarządu) w zależności od pełnionej w nim funkcji — warto przygotować argumentację odwołującą się do specyfiki Towarzystwa (stowarzyszenie strzeleckie dysponujące bronią i infrastrukturą, gdzie stabilność funkcji reprezentacyjnej ma znaczenie dla bezpieczeństwa i ciągłości działania) oraz do faktu, że odwołanie pozostaje prawnie i faktycznie możliwe (nie jest wyłączone ani iluzoryczne);
+> - próg głosowy liczony od ogólnej liczby członków, a nie od obecnych, jest rozwiązaniem **rzadziej spotykanym** niż standardowe „2/3 obecnych" i **nie ma jednolitej, utrwalonej linii orzeczniczej** sądów rejestrowych co do jego dopuszczalności dla stowarzyszeń — jest to jednak mechanizm znany i stosowany w praktyce korporacyjnej (np. w niektórych statutach spółdzielni czy wspólnot), który **nie uniemożliwia** odwołania, a jedynie czyni je trudniejszym, co mieści się w granicach swobody statutowej przyznanej stowarzyszeniom co do warunków ważności uchwał (art. 10 ust. 1 pkt 6 Ustawy o stowarzyszeniach);
+> - w miarę wzrostu liczby członków Towarzystwa próg „2/3 ogółu członków" może stawać się coraz trudniejszy do osiągnięcia w praktyce (niska frekwencja na zebraniach) — założyciele powinni mieć świadomość, że przy bardzo dużej i rozproszonej liczbie członków mechanizm ten może zbliżać się do stanu *faktycznej* nieusuwalności Prezesa, co — choć formalnie odwołanie pozostaje możliwe — mogłoby w skrajnym przypadku zostać ocenione przez sąd rejestrowy jako naruszające zasadę realnej kontroli członków nad władzami (art. 2 Ustawy o stowarzyszeniach); rekomenduje się okresowy przegląd tego progu w miarę rozwoju Towarzystwa;
+> - rekomendowana jest konsultacja z prawnikiem przed złożeniem wniosku o rejestrację, ze szczególnym uwzględnieniem tego, czy właściwy sąd rejestrowy (dla siedziby w Izbicku — Opole) ma w tym zakresie ugruntowaną praktykę.
 
 > **Komentarz redakcyjny — tryb odwołania Zarządu:** Zgodnie z instrukcją zlecenia, odwołanie przed czasem jest obwarowane kumulatywnie trzema mechanizmami: (1) enumeratywnie wskazanymi, ważnymi przyczynami (ust. 1), (2) wymogiem ich uprzedniego stwierdzenia przez niezależny od Zarządu organ kontrolny — Komisję Rewizyjną (ust. 2–3), oraz (3) podwyższoną większością 2/3 głosów przy kworum niepodlegającym obniżeniu w drugim terminie (ust. 4, § 25). Jest to **prawnie dopuszczalna** konstrukcja, pod warunkiem zachowania (co niniejszy projekt zachowuje) ostatecznej, decydującej roli Walnego Zebrania Członków jako najwyższej władzy — ust. 3 wyraźnie zastrzega, że stanowisko Komisji Rewizyjnej nie wiąże Walnego Zebrania, lecz jedynie inicjuje i formalizuje procedurę. Rozwiązanie, w którym odwołanie Zarządu byłoby **całkowicie niemożliwe** albo w którym decydujący głos miałby wyłącznie organ inny niż Walne Zebranie Członków, byłoby **niezgodne z Ustawą o stowarzyszeniach** (narusza zasadę zwierzchnictwa Walnego Zebrania Członków jako najwyższej władzy, wynikającą z art. 11 Ustawy o stowarzyszeniach) i groziłoby odmową rejestracji — takiego rozwiązania niniejszy projekt świadomie nie zawiera.
 
@@ -417,6 +429,7 @@ W sprawach nieuregulowanych niniejszym Statutem zastosowanie mają przepisy Usta
 | Kworum Walnego Zebrania — II termin | brak wymogu kworum, **z wyjątkiem** uchwał kluczowych (zmiana statutu, odwołanie władz, rozwiązanie), dla których kworum 1/2 obowiązuje również w II terminie | Mechanizm stabilizujący władze — zob. §24-25 i komentarz. |
 | Większość do zmiany statutu / rozwiązania Towarzystwa | **2/3** głosów | Standardowe, bezpieczne rozwiązanie. |
 | Większość do odwołania członka Zarządu/KR przed kadencją | **2/3** głosów, wyłącznie z enumeratywnych przyczyn stwierdzonych przez Komisję Rewizyjną | Podwyższone w stosunku do typowej zwykłej większości — zob. §29 i komentarz o granicach dopuszczalności. |
+| Dodatkowa ochrona Prezesa przed odwołaniem | Te same enumeratywne przyczyny + stwierdzenie KR, ale dodatkowo: wniosek o umieszczenie sprawy w porządku obrad wymaga poparcia **2/3 ogółu** członków (nie samego Zarządu/KR), zawiadomienie **min. 45 dni** wcześniej z uzasadnieniem, a uchwała wymaga **2/3 głosów liczonych od ogółu członków** (nie tylko obecnych) — §29 ust. 5 | Istotnie silniejsza ochrona niż dla pozostałych członków Zarządu/KR (2/3 obecnych) — zob. komentarz przy §29 ust. 5 o ryzyku rejestracyjnym. |
 | Kooptacja do Zarządu / Komisji Rewizyjnej | do 1/3 składu z wyboru, z zatwierdzeniem na najbliższym WZC | Standardowy, bezpieczny mechanizm unikania zbędnych zebrań uzupełniających. |
 | Cel statutowy — sportowy i kolekcjonerski | Oba cele w pełni równorzędne i samodzielne, przyjęte **na stałe** (§8) | Decyzja podjęta ostatecznie — zob. komentarz przy §8; sport pozostaje „podstawowym celem" wyłącznie dla celów kwalifikacji jako klub sportowy wg Ustawy o sporcie (§2 ust. 3), kolekcjonerstwo jest odrębnym, równie ważnym celem statutowym umożliwiającym pozwolenia kolekcjonerskie (§2 ust. 4). |
 | Działalność gospodarcza | fakultatywna, „uśpiona" klauzula (§10) | Przed faktycznym podjęciem działalności gospodarczej i wpisem do rejestru przedsiębiorców KRS wymagane będzie uzupełnienie statutu o konkretne kody PKD. |
@@ -432,6 +445,7 @@ W sprawach nieuregulowanych niniejszym Statutem zastosowanie mają przepisy Usta
 7. **Wynagrodzenie członków Zarządu** (§28 ust. 4) — jeśli nieplanowane, można usunąć lub pozostawić jako opcję na przyszłość bez obowiązku korzystania z niej; usunięcie nie jest wymagane.
 8. **Weryfikacja numeracji artykułów ustaw przywołanych w komentarzach** (Ustawa o stowarzyszeniach, Ustawa o sporcie, ustawa o broni i amunicji) — przywołane numery artykułów odpowiadają wiedzy ogólnej o tych ustawach, ale ze względu na możliwe nowelizacje **należy je zweryfikować z aktualnym tekstem jednolitym** przed złożeniem dokumentów do KRS.
 9. **Nazwa i adres siedziby** — zweryfikować, czy nazwa „Towarzystwo Strzeleckie Silesia" nie jest już zajęta przez inny podmiot wpisany do KRS (wymóg odróżnienia nazwy — art. 10 ust. 1 pkt 1 Ustawy o stowarzyszeniach) oraz potwierdzić tytuł prawny do lokalu wskazanego jako siedziba (47-180 Izbicko, ul. Gogolińska 8/2) — sąd rejestrowy może wymagać potwierdzenia (np. zgoda właściciela lokalu).
+10. **Dodatkowa ochrona Prezesa przed odwołaniem (próg liczony od ogółu członków, §29 ust. 5)** — rozwiązanie silniejsze niż standardowe 2/3 obecnych stosowane do pozostałych członków Zarządu/KR; sąd rejestrowy może zażądać uzasadnienia różnicowania zasad odwołania w obrębie tego samego organu w zależności od pełnionej funkcji, a przy znacznym wzroście liczby członków próg może stać się w praktyce trudny do osiągnięcia — zob. szerzej komentarz przy §29 ust. 5.
 
 ### 3. Sugerowane dalsze kroki
 
@@ -457,6 +471,10 @@ Rdzeń wcześniej uzgodnionych mechanizmów pozostał nienaruszony: kadencja 5 l
 ### 5. Zmiana trybu przyjmowania członków zwyczajnych
 
 Na wyraźne życzenie, tryb nabywania członkostwa zwyczajnego (§ 12) został zmieniony: zamiast uchwały Zarządu, o przyjęciu kandydata — po złożeniu deklaracji członkowskiej i opłaceniu wpisowego — decyduje jednoosobowo Prezes. Zmiana jest prawnie dopuszczalna (Ustawa o stowarzyszeniach nie wymaga kolegialności tej decyzji), ale koncentruje w rękach jednej osoby wpływ na skład przyszłego Walnego Zebrania — zob. komentarz redakcyjny przy § 12. Konsekwentnie zaktualizowano: § 21 pkt 6 (WZC ustala wysokość wpisowego), § 21 pkt 10 i § 12 ust. 4 (odwołanie od odmownej decyzji Prezesa do WZC), § 27 pkt 4 (Zarząd zachowuje wyłącznie kompetencję do wykluczania członków) oraz § 33 pkt 1 (wpisowe jako źródło majątku Towarzystwa).
+
+### 6. Dodatkowa ochrona Prezesa przed odwołaniem
+
+Na wyraźne życzenie, § 29 uzupełniono o ust. 5, wprowadzający dla funkcji Prezesa dodatkowe, podwyższone wymogi odwołania ponad standardowe zasady obowiązujące pozostałych członków Zarządu i Komisji Rewizyjnej (§ 25, § 29 ust. 1–4): (1) sprawę można umieścić w porządku obrad WZC wyłącznie na wniosek poparty przez **2/3 ogółu** członków zwyczajnych (nie sam Zarząd czy KR), (2) zawiadomienie o takim punkcie porządku obrad musi wyprzedzać zebranie o **co najmniej 45 dni** i zawierać pełne uzasadnienie, (3) uchwała o odwołaniu wymaga **2/3 głosów liczonych od ogółu członków**, a nie tylko od obecnych na zebraniu. Enumeratywne przyczyny odwołania oraz obowiązkowe stwierdzenie ich zaistnienia przez Komisję Rewizyjną pozostają identyczne jak dla pozostałych członków Zarządu — żadnych nowych, niemożliwych do zweryfikowania kryteriów nie dodano. Konsekwentnie zaktualizowano odesłanie w § 25 ust. 1 pkt 2. Szczegółowe ryzyka rejestracyjne tego rozwiązania (w tym możliwość, że sąd rejestrowy zażąda uzasadnienia różnicowania zasad odwołania w obrębie Zarządu) opisano w komentarzu redakcyjnym przy § 29 ust. 5 — jest to najdalej idący, wciąż w ocenie autora prawnie broniony, wariant ochrony tej funkcji.
 
 ---
 

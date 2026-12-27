@@ -237,7 +237,7 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 
 1. Uchwały w następujących sprawach wymagają większości kwalifikowanej 2/3 (dwóch trzecich) głosów:
    1) zmiana Statutu;
-   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, zgodnie z § 29;
+   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, zgodnie z § 29, z zastrzeżeniem surowszych zasad dotyczących odwołania Prezesa, określonych w § 29 ust. 5;
    3) rozwiązanie Towarzystwa i przeznaczenie jego majątku.
 2. Dla uchwał wskazanych w ust. 1, wymóg kworum określony w § 24 ust. 2 (obecność co najmniej 1/2 ogólnej liczby członków zwyczajnych) obowiązuje również w drugim terminie Walnego Zebrania Członków — nie stosuje się w tym zakresie obniżenia (zniesienia) kworum przewidzianego w § 24 ust. 3.
 
@@ -280,7 +280,12 @@ Do kompetencji Zarządu należy w szczególności:
    4) prawomocne skazanie za przestępstwo umyślne.
 2. Zaistnienie przyczyny, o której mowa w ust. 1 pkt 1–2, stwierdza w drodze uchwały Komisja Rewizyjna, po przeprowadzeniu postępowania wyjaśniającego, w którym zainteresowanemu członkowi Zarządu zapewnia się możliwość złożenia wyjaśnień.
 3. Uchwała Komisji Rewizyjnej, o której mowa w ust. 2, stanowi podstawę do umieszczenia sprawy odwołania członka Zarządu w porządku obrad najbliższego Walnego Zebrania Członków; nie jest ona wiążąca dla Walnego Zebrania Członków, które samodzielnie ocenia zaistnienie przyczyny odwołania oraz podejmuje uchwałę w tym przedmiocie zgodnie z § 25.
-4. Uchwała o odwołaniu członka Zarządu przed upływem kadencji wymaga większości 2/3 głosów przy kworum i w trybie określonym w § 25.
+4. Uchwała o odwołaniu członka Zarządu przed upływem kadencji wymaga większości 2/3 głosów przy kworum i w trybie określonym w § 25, z zastrzeżeniem ust. 5 w odniesieniu do odwołania Prezesa.
+5. Odwołanie Prezesa przed upływem kadencji podlega dodatkowym, podwyższonym wymogom w stosunku do określonych w ust. 1–4 i § 25:
+   1) przyczyny odwołania Prezesa są wyłącznie przyczynami określonymi w ust. 1 i wymagają uprzedniego stwierdzenia przez Komisję Rewizyjną w trybie określonym w ust. 2–3;
+   2) sprawę odwołania Prezesa umieszcza się w porządku obrad Walnego Zebrania Członków wyłącznie na pisemny wniosek co najmniej 2/3 (dwóch trzecich) ogólnej liczby członków zwyczajnych Towarzystwa, złożony łącznie ze stwierdzeniem Komisji Rewizyjnej, o którym mowa w pkt 1; sam wniosek Zarządu lub Komisji Rewizyjnej, bez poparcia określonej w niniejszym punkcie liczby członków, nie jest do tego wystarczający;
+   3) o terminie Walnego Zebrania Członków, w którego porządku obrad znajduje się punkt dotyczący odwołania Prezesa, Zarząd zawiadamia członków nie później niż 45 dni przed terminem Zebrania, załączając do zawiadomienia pełne uzasadnienie wniosku, o którym mowa w pkt 2, oraz treść stwierdzenia Komisji Rewizyjnej;
+   4) uchwała o odwołaniu Prezesa wymaga większości 2/3 (dwóch trzecich) głosów, liczonej od ogólnej liczby wszystkich członków zwyczajnych Towarzystwa uprawnionych do głosowania, a nie — jak w pozostałych sprawach — wyłącznie od głosów oddanych przez członków obecnych na Walnym Zebraniu Członków; do tej uchwały nie stosuje się § 24 ust. 3 w zakresie, w jakim przewiduje on możliwość podjęcia uchwały w drugim terminie bez względu na liczbę obecnych.
 
 ### C. Komisja Rewizyjna
 
