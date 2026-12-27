@@ -103,7 +103,7 @@ Towarzystwo ma członków zwyczajnych, wspierających i honorowych.
 Członek zwyczajny ma prawo w szczególności do:
 
 1. czynnego i biernego prawa wyborczego do władz Towarzystwa, z zastrzeżeniem § 12 ust. 2–3;
-2. uczestniczenia w Walnym Zebraniu Członków z głosem decydującym;
+2. uczestniczenia w Walnym Zebraniu Członków z głosem decydującym, a po zastąpieniu go Walnym Zebraniem Delegatów — udziału w wyborze delegatów (§ 26);
 3. korzystania z obiektów, urządzeń, sprzętu sportowego oraz pomocy szkoleniowej Towarzystwa, na zasadach określonych przez Zarząd;
 4. uczestniczenia w zawodach, szkoleniach i innych imprezach organizowanych przez Towarzystwo;
 5. otrzymania, na swój wniosek, zaświadczenia o członkostwie w Towarzystwie oraz innych dokumentów wymaganych przepisami, w tym dla celów postępowania o wydanie pozwolenia na broń;
@@ -151,9 +151,9 @@ Członek zwyczajny jest obowiązany do:
 
 **§ 18.**
 
-1. Władzami Towarzystwa są Walne Zebranie Członków, Zarząd i Komisja Rewizyjna.
+1. Władzami Towarzystwa są Walne Zebranie Członków (z zastrzeżeniem § 26), Zarząd i Komisja Rewizyjna.
 2. Kadencja Zarządu i Komisji Rewizyjnej trwa 5 (pięć) lat, licząc od dnia wyboru. Mandat ustępujących władz wygasa z dniem wyboru nowych władz przez najbliższe sprawozdawczo-wyborcze Walne Zebranie Członków, o którym mowa w § 22 pkt 2, nie później jednak niż po upływie 3 miesięcy od dnia zakończenia kadencji.
-3. Członkowie władz Towarzystwa pełnią swoje funkcje społecznie, z zastrzeżeniem § 28 ust. 4.
+3. Członkowie władz Towarzystwa pełnią swoje funkcje społecznie, z zastrzeżeniem § 29 ust. 4.
 4. Jeżeli Statut nie stanowi inaczej, uchwały władz Towarzystwa podejmowane są w głosowaniu jawnym, zwykłą większością głosów, w obecności co najmniej połowy osób uprawnionych do głosowania (kworum); Walne Zebranie Członków może uchwalić głosowanie tajne dla poszczególnych spraw, a wybory do władz Towarzystwa odbywają się w głosowaniu tajnym, chyba że Walne Zebranie Członków postanowi inaczej jednomyślnie.
 5. Nie można być jednocześnie członkiem Zarządu i Komisji Rewizyjnej.
 
@@ -163,11 +163,11 @@ Członek zwyczajny jest obowiązany do:
 2. W razie wygaśnięcia mandatu członka Zarządu lub Komisji Rewizyjnej w trakcie kadencji, organ ten jest uprawniony do uzupełnienia swojego składu w drodze kooptacji, spośród członków zwyczajnych Towarzystwa, w liczbie nieprzekraczającej jednej trzeciej (1/3) liczby członków danego organu pochodzących z wyboru Walnego Zebrania Członków. Kooptacja wymaga zatwierdzenia przez najbliższe Walne Zebranie Członków; do tego czasu osoba dokooptowana wykonuje wszelkie prawa i obowiązki członka danego organu.
 3. Jeżeli liczba wakatów przekracza limit określony w ust. 2, Zarząd jest obowiązany zwołać Nadzwyczajne Walne Zebranie Członków w celu uzupełnienia składu władz w drodze wyborów, w terminie 60 dni od dnia powstania takiej sytuacji.
 
-### A. Walne Zebranie Członków
+### A. Walne Zebranie Członków (Delegatów)
 
 **§ 20.**
 
-Walne Zebranie Członków jest najwyższą władzą Towarzystwa.
+Walne Zebranie Członków jest najwyższą władzą Towarzystwa, z zastrzeżeniem § 26.
 
 **§ 21.**
 
@@ -203,7 +203,7 @@ Zarząd zwołuje Zwyczajne Walne Zebranie Członków:
 
 **§ 24.**
 
-1. O terminie, miejscu i porządku obrad Walnego Zebrania Członków Zarząd powiadamia członków pisemnie lub za pomocą środków komunikacji elektronicznej (na adres wskazany przez członka), nie później niż 21 dni przed terminem Zebrania, z zastrzeżeniem § 29 ust. 4.
+1. O terminie, miejscu i porządku obrad Walnego Zebrania Członków Zarząd powiadamia członków pisemnie lub za pomocą środków komunikacji elektronicznej (na adres wskazany przez członka), nie później niż 21 dni przed terminem Zebrania, z zastrzeżeniem § 30 ust. 4.
 2. Walne Zebranie Członków jest władne do podejmowania uchwał w pierwszym terminie przy obecności co najmniej połowy (1/2) ogólnej liczby członków zwyczajnych uprawnionych do głosowania.
 3. W razie braku kworum w pierwszym terminie, Walne Zebranie Członków odbywa się w drugim terminie, wyznaczonym w tym samym dniu 30 minut później, i jest wówczas władne do podejmowania uchwał bez względu na liczbę obecnych członków uprawnionych do głosowania — z wyjątkiem spraw wskazanych w § 25 ust. 2, dla których wymóg kworum obowiązuje również w drugim terminie.
 
@@ -211,19 +211,30 @@ Zarząd zwołuje Zwyczajne Walne Zebranie Członków:
 
 1. Uchwały w następujących sprawach wymagają większości kwalifikowanej 2/3 (dwóch trzecich) głosów:
    1) zmiana Statutu;
-   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, na zasadach określonych w § 29;
+   2) odwołanie członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji, na zasadach określonych w § 30;
    3) rozwiązanie Towarzystwa i przeznaczenie jego majątku.
 2. Dla uchwał wskazanych w ust. 1 kworum określone w § 24 ust. 2 obowiązuje również w drugim terminie Walnego Zebrania Członków.
 
+**§ 26.**
+
+1. Jeżeli liczba członków zwyczajnych Towarzystwa przekroczy 100, Walne Zebranie Członków zastępuje się Walnym Zebraniem Delegatów.
+2. Zwołując Walne Zebranie Członków, Zarząd stwierdza w drodze uchwały, czy liczba członków zwyczajnych według ewidencji na dzień zwołania przekracza 100. Jeżeli tak, to Zebranie i następne odbywają się jako Walne Zebrania Delegatów, po uprzednim przeprowadzeniu wyborów delegatów. Jeżeli Zebranie zwołuje Komisja Rewizyjna, wykonuje ona czynności Zarządu określone w niniejszym paragrafie.
+3. Jednego delegata wybiera się na każde rozpoczęte 20 członków zwyczajnych. Wyłącznie dla celów wyborów Zarząd dzieli członków zwyczajnych, w porządku alfabetycznym nazwisk, na tyle możliwie równych grup, ilu delegatów należy wybrać. Każda grupa wybiera ze swojego grona jednego delegata.
+4. Delegatów wybiera się w głosowaniu tajnym na zebraniach wyborczych grup, zwoływanych przez Zarząd. O zebraniu wyborczym zawiadamia się członków grupy pisemnie lub za pomocą środków komunikacji elektronicznej (na adres wskazany przez członka), nie później niż 14 dni przed jego terminem.
+5. Zebranie wyborcze dokonuje wyboru w pierwszym terminie przy obecności więcej niż połowy uprawnionych członków grupy, a w drugim terminie, wyznaczonym tego samego dnia 30 minut później, bez względu na liczbę obecnych. Delegatem zostaje kandydat, który otrzymał najwięcej głosów; przy równej liczbie głosów rozstrzyga losowanie.
+6. Kadencja delegatów pokrywa się z kadencją Zarządu i Komisji Rewizyjnej określoną w § 18 ust. 2. Nowych delegatów wybiera się przed sprawozdawczo-wyborczym Walnym Zebraniem Delegatów; do dnia ich wyboru mandat zachowują delegaci dotychczasowi, nie dłużej jednak niż przez 3 miesiące po zakończeniu kadencji. W razie wygaśnięcia mandatu delegata w trakcie kadencji jego grupa wybiera nowego delegata na zasadach określonych w ust. 4–5.
+7. Od dnia wyboru delegatów przepisy Statutu o Walnym Zebraniu Członków, w tym o jego kompetencjach, zwoływaniu, zawiadomieniach, kworum i większościach, stosuje się odpowiednio do Walnego Zebrania Delegatów, a progi liczone od ogólnej liczby członków zwyczajnych (w tym określone w § 23 ust. 1 pkt 3, § 30 ust. 3 i § 35 ust. 2) liczy się od ogólnej liczby delegatów, którzy wykonują związane z nimi uprawnienia. Bierne prawo wyborcze do władz przysługuje nadal wszystkim uprawnionym członkom Towarzystwa.
+8. Jeżeli na koniec dwóch kolejnych lat obrachunkowych liczba członków zwyczajnych nie przekracza 100, Walne Zebranie Delegatów może uchwałą przywrócić Walne Zebranie Członków; z dniem podjęcia tej uchwały mandaty delegatów wygasają.
+
 ### B. Zarząd
 
-**§ 26.**
+**§ 27.**
 
 1. Zarząd kieruje całokształtem działalności Towarzystwa w okresie między Walnymi Zebraniami Członków i odpowiada za swoją pracę przed Walnym Zebraniem Członków.
 2. Zarząd składa się z 3 (trzech) osób: Prezesa, Wiceprezesa i Sekretarza, wybieranych przez Walne Zebranie Członków w głosowaniu tajnym.
 3. Prezesa Zarządu wybiera Walne Zebranie Członków w wyborach odrębnych od wyborów pozostałych członków Zarządu; pozostały skład Zarządu konstytuuje się na pierwszym posiedzeniu po wyborach.
 
-**§ 27.**
+**§ 28.**
 
 Do kompetencji Zarządu należy w szczególności:
 
@@ -237,7 +248,7 @@ Do kompetencji Zarządu należy w szczególności:
 8. składanie Walnemu Zebraniu Członków sprawozdań z działalności Towarzystwa;
 9. podejmowanie decyzji we wszystkich sprawach niezastrzeżonych do kompetencji innych władz Towarzystwa.
 
-**§ 28.**
+**§ 29.**
 
 1. Posiedzenia Zarządu odbywają się w miarę potrzeb, nie rzadziej niż raz na kwartał.
 2. Uchwały Zarządu zapadają zwykłą większością głosów, w obecności co najmniej połowy jego członków, w tym Prezesa lub Wiceprezesa; w razie równości głosów decyduje głos Prezesa.
@@ -245,7 +256,7 @@ Do kompetencji Zarządu należy w szczególności:
 4. Walne Zebranie Członków może w drodze uchwały przyznać członkom Zarządu wynagrodzenie za czynności wykonywane w związku z pełnioną funkcją.
 5. Zarząd może w drodze uchwały ustanawiać pełnomocników do prowadzenia określonych spraw Towarzystwa, w szczególności finansowych, zawierania umów oraz reprezentowania Towarzystwa w oznaczonych sprawach. Pełnomocnictwa udzielają na piśmie członkowie Zarządu zgodnie z ust. 3; określa ono zakres umocowania i może być w każdym czasie odwołane. W umowach i sporach z członkiem Zarządu reprezentację Towarzystwa określa art. 11 ust. 4 Ustawy o stowarzyszeniach.
 
-**§ 29.**
+**§ 30.**
 
 1. Walne Zebranie Członków może odwołać członka Zarządu lub Komisji Rewizyjnej przed upływem kadencji wyłącznie z ważnych przyczyn, do których należą:
    1) rażące lub uporczywe naruszenie Statutu, regulaminów lub uchwał władz Towarzystwa;
@@ -260,12 +271,12 @@ Do kompetencji Zarządu należy w szczególności:
 
 ### C. Komisja Rewizyjna
 
-**§ 30.**
+**§ 31.**
 
 1. Komisja Rewizyjna jest organem kontroli wewnętrznej Towarzystwa, odrębnym od Zarządu i niepodlegającym mu w zakresie wykonywania kontroli.
 2. Komisja Rewizyjna składa się z 3 (trzech) osób, wybieranych przez Walne Zebranie Członków w głosowaniu tajnym, w tym Przewodniczącego, wybieranego przez Komisję ze swojego składu na pierwszym posiedzeniu.
 
-**§ 31.**
+**§ 32.**
 
 Do kompetencji Komisji Rewizyjnej należy w szczególności:
 
@@ -273,18 +284,18 @@ Do kompetencji Komisji Rewizyjnej należy w szczególności:
 2. składanie Walnemu Zebraniu Członków sprawozdań z przeprowadzonych kontroli oraz wniosków w przedmiocie udzielenia Zarządowi absolutorium;
 3. prawo żądania zwołania posiedzenia Zarządu oraz prawo uczestniczenia, z głosem doradczym, w posiedzeniach Zarządu;
 4. prawo żądania zwołania Nadzwyczajnego Walnego Zebrania Członków, zgodnie z § 23;
-5. prowadzenie postępowań wyjaśniających oraz stwierdzanie w drodze uchwały zaistnienia przyczyn odwołania członka Zarządu lub Komisji Rewizyjnej, zgodnie z § 29;
+5. prowadzenie postępowań wyjaśniających oraz stwierdzanie w drodze uchwały zaistnienia przyczyn odwołania członka Zarządu lub Komisji Rewizyjnej, zgodnie z § 30;
 6. rozstrzyganie spraw spornych pomiędzy Zarządem a pozostałymi członkami Towarzystwa dotyczących gospodarki finansowej lub majątkowej.
 
 ---
 
 ## Rozdział V. Majątek i fundusze Towarzystwa
 
-**§ 32.**
+**§ 33.**
 
 Majątek Towarzystwa powstaje ze składek członkowskich i wpisowego, darowizn, spadków, zapisów, dotacji, subwencji i grantów (w tym ze środków publicznych krajowych i unijnych), dochodów z majątku Towarzystwa, ofiarności publicznej, działalności gospodarczej (§ 10) oraz innych wpływów zgodnych z prawem.
 
-**§ 33.**
+**§ 34.**
 
 1. Cały dochód Towarzystwa, w tym dochód z działalności gospodarczej, jeśli jest prowadzona, służy wyłącznie realizacji celów statutowych i nie może być przeznaczony do podziału między członków Towarzystwa.
 2. Rokiem obrachunkowym Towarzystwa jest rok kalendarzowy.
@@ -293,7 +304,7 @@ Majątek Towarzystwa powstaje ze składek członkowskich i wpisowego, darowizn, 
 
 ## Rozdział VI. Zmiana Statutu
 
-**§ 34.**
+**§ 35.**
 
 1. Zmiana Statutu wymaga uchwały Walnego Zebrania Członków podjętej zgodnie z § 25.
 2. Projekt zmiany Statutu może zgłosić Zarząd, Komisja Rewizyjna lub grupa co najmniej 1/5 ogólnej liczby członków zwyczajnych Towarzystwa.
@@ -303,7 +314,7 @@ Majątek Towarzystwa powstaje ze składek członkowskich i wpisowego, darowizn, 
 
 ## Rozdział VII. Rozwiązanie Towarzystwa
 
-**§ 35.**
+**§ 36.**
 
 1. Uchwałę o rozwiązaniu Towarzystwa podejmuje Walne Zebranie Członków zgodnie z § 25.
 2. Uchwała o rozwiązaniu Towarzystwa określa sposób jego likwidacji oraz cel, na jaki zostanie przeznaczony majątek Towarzystwa.
@@ -314,10 +325,10 @@ Majątek Towarzystwa powstaje ze składek członkowskich i wpisowego, darowizn, 
 
 ## Rozdział VIII. Postanowienia przejściowe i końcowe
 
-**§ 36.**
+**§ 37.**
 
 Statut uchwaliło Zebranie Założycielskie Towarzystwa Strzeleckiego Silesia w Izbicku w dniu ____________ 20___ r.
 
-**§ 37.**
+**§ 38.**
 
 W sprawach nieuregulowanych Statutem stosuje się przepisy Ustawy o stowarzyszeniach, Ustawy o sporcie i inne właściwe przepisy prawa.
