@@ -127,7 +127,7 @@ Członek zwyczajny jest obowiązany do:
    3) wykluczenia decyzją Prezesa z powodu:
       a) rażącego lub uporczywego naruszania postanowień Statutu, regulaminów lub uchwał władz Towarzystwa,
       b) działania na szkodę Towarzystwa,
-      c) zalegania ze składkami powyżej 12 miesięcy mimo wezwania do zapłaty,
+      c) zalegania ze składkami powyżej 3 miesięcy mimo wezwania do zapłaty,
       d) prawomocnego skazania za przestępstwo umyślne, w tym w szczególności przeciwko życiu, zdrowiu lub popełnione z użyciem broni;
    4) utraty pozwolenia na broń wydanego dla celów sportowych lub kolekcjonerskich, jeżeli utrata ta nastąpiła z przyczyn zawinionych przez członka i jest nie do pogodzenia z celami Towarzystwa — w zakresie w jakim dalsze członkostwo byłoby sprzeczne z celami określonymi w § 8.
 2. Decyzję o wykluczeniu podejmuje Prezes, po umożliwieniu członkowi złożenia wyjaśnień.
