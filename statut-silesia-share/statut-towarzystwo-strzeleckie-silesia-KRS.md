@@ -21,7 +21,7 @@
 **§ 3.**
 
 1. Towarzystwo działa na obszarze Rzeczypospolitej Polskiej, ze szczególnym uwzględnieniem województwa opolskiego i powiatu strzeleckiego, a dla realizacji swoich celów może działać także za granicą.
-2. Siedzibą Towarzystwa jest Izbicko, adres: 47-180 Izbicko, ul. Gogolińska 8/2.
+2. Siedzibą Towarzystwa jest Izbicko.
 
 **§ 4.**
 

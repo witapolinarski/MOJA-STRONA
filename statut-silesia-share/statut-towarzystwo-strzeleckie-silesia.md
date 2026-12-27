@@ -25,7 +25,7 @@
 **§ 3.**
 
 1. Towarzystwo działa na obszarze Rzeczypospolitej Polskiej, ze szczególnym uwzględnieniem województwa opolskiego i powiatu strzeleckiego, a dla realizacji swoich celów może działać także za granicą.
-2. Siedzibą Towarzystwa jest Izbicko, adres: 47-180 Izbicko, ul. Gogolińska 8/2.
+2. Siedzibą Towarzystwa jest Izbicko.
 
 **§ 4.**
 
@@ -399,7 +399,7 @@ W sprawach nieuregulowanych Statutem stosuje się przepisy Ustawy o stowarzyszen
 6. **Działalność gospodarcza** — jeśli planowana, statut musi przed złożeniem wniosku zawierać konkretne kody PKD; obecna, ogólna klauzula (§10) jest niewystarczająca do wpisu do rejestru przedsiębiorców, choć wystarczająca dla samej rejestracji stowarzyszenia.
 7. **Wynagrodzenie członków Zarządu** (§27 ust. 4) — jeśli nieplanowane, można usunąć lub pozostawić jako opcję na przyszłość bez obowiązku korzystania z niej; usunięcie nie jest wymagane.
 8. **Weryfikacja numeracji artykułów ustaw przywołanych w komentarzach** (Ustawa o stowarzyszeniach, Ustawa o sporcie, ustawa o broni i amunicji) — przywołane numery artykułów odpowiadają wiedzy ogólnej o tych ustawach, ale ze względu na możliwe nowelizacje **należy je zweryfikować z aktualnym tekstem jednolitym** przed złożeniem dokumentów do KRS.
-9. **Nazwa i adres siedziby** — zweryfikować, czy nazwa „Towarzystwo Strzeleckie Silesia" nie jest już zajęta przez inny podmiot wpisany do KRS (wymóg odróżnienia nazwy — art. 10 ust. 1 pkt 1 Ustawy o stowarzyszeniach) oraz potwierdzić tytuł prawny do lokalu wskazanego jako siedziba (47-180 Izbicko, ul. Gogolińska 8/2) — sąd rejestrowy może wymagać potwierdzenia (np. zgoda właściciela lokalu).
+9. **Nazwa i adres siedziby** — zweryfikować, czy nazwa „Towarzystwo Strzeleckie Silesia" nie jest już zajęta przez inny podmiot wpisany do KRS (wymóg odróżnienia nazwy — art. 10 ust. 1 pkt 1 Ustawy o stowarzyszeniach) oraz potwierdzić tytuł prawny do lokalu, którego adres zostanie podany we wniosku do KRS (47-180 Izbicko, ul. Gogolińska 8/2) — sąd rejestrowy może wymagać potwierdzenia (np. zgoda właściciela lokalu).
 10. **Jedna wspólna lista delegatów (§ 24)** — kto ma większość na zebraniu wyborczym, obsadza wszystkie mandaty, a potem może spełnić progi do odwołania władz (nadal po stwierdzeniu przyczyny przez Komisję Rewizyjną). W drugim terminie nie ma kworum. Zalecane: głos najwyżej na połowę mandatów albo kworum także w drugim terminie.
 
 ### 3. Sugerowane dalsze kroki
