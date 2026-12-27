@@ -243,6 +243,7 @@ Do kompetencji Zarządu należy w szczególności:
 2. Uchwały Zarządu zapadają zwykłą większością głosów, w obecności co najmniej połowy jego członków, w tym Prezesa lub Wiceprezesa; w razie równości głosów decyduje głos Prezesa.
 3. Do składania oświadczeń woli w imieniu Towarzystwa, w tym do zaciągania zobowiązań majątkowych oraz zawierania umów, uprawnieni są dwaj członkowie Zarządu działający łącznie, w tym zawsze Prezes lub Wiceprezes.
 4. Walne Zebranie Członków może w drodze uchwały przyznać członkom Zarządu wynagrodzenie za czynności wykonywane w związku z pełnioną funkcją.
+5. Zarząd może w drodze uchwały ustanawiać pełnomocników do prowadzenia określonych spraw Towarzystwa, w szczególności finansowych, zawierania umów oraz reprezentowania Towarzystwa w oznaczonych sprawach. Pełnomocnictwa udzielają na piśmie członkowie Zarządu zgodnie z ust. 3; określa ono zakres umocowania i może być w każdym czasie odwołane. W umowach i sporach z członkiem Zarządu reprezentację Towarzystwa określa art. 11 ust. 4 Ustawy o stowarzyszeniach.
 
 **§ 29.**
 
