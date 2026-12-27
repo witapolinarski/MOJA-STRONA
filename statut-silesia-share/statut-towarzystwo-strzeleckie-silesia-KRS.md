@@ -183,8 +183,7 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 8. podejmowanie uchwał w sprawie podjęcia, zakresu i zakończenia działalności gospodarczej Towarzystwa;
 9. nadawanie i pozbawianie godności członka honorowego;
 10. rozpatrywanie odwołań od decyzji Prezesa i uchwał Zarządu w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 17 ust. 3;
-11. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku;
-12. podejmowanie innych uchwał w sprawach niezastrzeżonych do kompetencji pozostałych władz Towarzystwa.
+11. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku.
 
 **§ 22.**
 

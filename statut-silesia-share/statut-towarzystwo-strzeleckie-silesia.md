@@ -204,8 +204,7 @@ Do kompetencji Walnego Zebrania Członków należy w szczególności:
 8. podejmowanie uchwał w sprawie podjęcia, zakresu i zakończenia działalności gospodarczej Towarzystwa;
 9. nadawanie i pozbawianie godności członka honorowego;
 10. rozpatrywanie odwołań od decyzji Prezesa i uchwał Zarządu w sprawach członkowskich, zgodnie z § 12 ust. 4 i § 17 ust. 3;
-11. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku;
-12. podejmowanie innych uchwał w sprawach niezastrzeżonych do kompetencji pozostałych władz Towarzystwa.
+11. podejmowanie uchwały o rozwiązaniu Towarzystwa i przeznaczeniu jego majątku.
 
 **§ 22.**
 
@@ -395,9 +394,8 @@ W sprawach nieuregulowanych Statutem stosuje się przepisy Ustawy o stowarzyszen
 5. **Minimalna liczba założycieli (7 osób)** — do zweryfikowania przed Zebraniem Założycielskim; konieczne przygotowanie kompletu dokumentów rejestracyjnych (KRS-W20 i załączniki, lista założycieli, protokół, uchwały).
 6. **Działalność gospodarcza** — jeśli planowana, statut musi przed złożeniem wniosku zawierać konkretne kody PKD; obecna, ogólna klauzula (§10) jest niewystarczająca do wpisu do rejestru przedsiębiorców, choć wystarczająca dla samej rejestracji stowarzyszenia.
 7. **Wynagrodzenie członków Zarządu** (§28 ust. 4) — jeśli nieplanowane, można usunąć lub pozostawić jako opcję na przyszłość bez obowiązku korzystania z niej; usunięcie nie jest wymagane.
-8. **Dwa organy z kompetencją „we wszystkich pozostałych sprawach”** — § 21 pkt 12 przyznaje ją Walnemu Zebraniu, a § 27 pkt 9 Zarządowi. Sąd rejestrowy lub prawnik może zalecić pozostawienie tylko jednej (zwykle Zarządowi); nie zmieniono tego, bo to rozstrzygnięcie merytoryczne.
-9. **Weryfikacja numeracji artykułów ustaw przywołanych w komentarzach** (Ustawa o stowarzyszeniach, Ustawa o sporcie, ustawa o broni i amunicji) — przywołane numery artykułów odpowiadają wiedzy ogólnej o tych ustawach, ale ze względu na możliwe nowelizacje **należy je zweryfikować z aktualnym tekstem jednolitym** przed złożeniem dokumentów do KRS.
-10. **Nazwa i adres siedziby** — zweryfikować, czy nazwa „Towarzystwo Strzeleckie Silesia" nie jest już zajęta przez inny podmiot wpisany do KRS (wymóg odróżnienia nazwy — art. 10 ust. 1 pkt 1 Ustawy o stowarzyszeniach) oraz potwierdzić tytuł prawny do lokalu wskazanego jako siedziba (47-180 Izbicko, ul. Gogolińska 8/2) — sąd rejestrowy może wymagać potwierdzenia (np. zgoda właściciela lokalu).
+8. **Weryfikacja numeracji artykułów ustaw przywołanych w komentarzach** (Ustawa o stowarzyszeniach, Ustawa o sporcie, ustawa o broni i amunicji) — przywołane numery artykułów odpowiadają wiedzy ogólnej o tych ustawach, ale ze względu na możliwe nowelizacje **należy je zweryfikować z aktualnym tekstem jednolitym** przed złożeniem dokumentów do KRS.
+9. **Nazwa i adres siedziby** — zweryfikować, czy nazwa „Towarzystwo Strzeleckie Silesia" nie jest już zajęta przez inny podmiot wpisany do KRS (wymóg odróżnienia nazwy — art. 10 ust. 1 pkt 1 Ustawy o stowarzyszeniach) oraz potwierdzić tytuł prawny do lokalu wskazanego jako siedziba (47-180 Izbicko, ul. Gogolińska 8/2) — sąd rejestrowy może wymagać potwierdzenia (np. zgoda właściciela lokalu).
 
 ### 3. Sugerowane dalsze kroki
 
@@ -435,6 +433,7 @@ Na wyraźne życzenie usunięto lub skrócono zapisy, które powtarzały ustawę
 - **Usunięte powtórzenia:** drugi i trzeci ustęp § 10 (powtórzone w § 34 i § 21 pkt 8), ust. 4–5 § 24 (§ 18 ust. 4), uwaga o kompetencjach Prezesa w § 27, odesłanie do § 28 w § 34.
 - **Usunięte jako wynikające z ustawy:** data nabycia osobowości prawnej, praca społeczna i zatrudnianie pracowników (§ 5), przedstawiciel osoby prawnej (§ 15), członkowie Zarządu jako domyślni likwidatorzy (§ 36), wejście Statutu w życie (§ 37).
 - **Skrócone:** § 1, 3, 5, 6, 10–13, 15, 18, 19, 22, 25, 28, 33, 35–38; usunięto też ogólnikowe „inne uprawnienia” z § 13.
+- **Jedna kompetencja domyślna:** sprawy niezastrzeżone dla innych władz należą wyłącznie do Zarządu (§ 27 pkt 9); usunięto dublujący je § 21 pkt 12.
 
 ---
 
