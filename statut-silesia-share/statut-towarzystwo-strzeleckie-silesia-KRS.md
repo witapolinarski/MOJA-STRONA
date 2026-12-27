@@ -130,8 +130,8 @@ Członek zwyczajny jest obowiązany do:
       c) zalegania ze składkami powyżej 3 miesięcy mimo wezwania do zapłaty,
       d) prawomocnego skazania za przestępstwo umyślne;
    4) utraty pozwolenia na broń wydanego dla celów sportowych lub kolekcjonerskich, jeżeli utrata ta nastąpiła z przyczyn zawinionych przez członka i jest nie do pogodzenia z celami Towarzystwa — w zakresie w jakim dalsze członkostwo byłoby sprzeczne z celami określonymi w § 8.
-2. Decyzję o wykluczeniu podejmuje Prezes, po umożliwieniu członkowi złożenia wyjaśnień.
-3. Od decyzji Prezesa o wykluczeniu przysługuje odwołanie do najbliższego Walnego Zebrania Członków, w terminie 30 dni. Decyzja o wykluczeniu nie jest wykonywana do czasu rozstrzygnięcia odwołania.
+2. Decyzję o wykluczeniu podejmuje Prezes, po umożliwieniu członkowi złożenia wyjaśnień. Decyzję wraz z uzasadnieniem doręcza się członkowi listem poleconym lub pocztą elektroniczną, na adres wskazany przez członka.
+3. Od decyzji Prezesa o wykluczeniu przysługuje odwołanie do najbliższego Walnego Zebrania Członków, w terminie 7 dni od dnia doręczenia decyzji. Decyzja o wykluczeniu nie jest wykonywana do czasu rozstrzygnięcia odwołania.
 4. Uchwała Walnego Zebrania Członków rozstrzygająca odwołanie jest ostateczna.
 
 ---
